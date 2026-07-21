@@ -1,0 +1,2942 @@
+WEBVTT
+
+1
+00:00:00.070 --> 00:00:05.680
+[Applause] <v John Donvan>This is Open to Debate. Welcome
+
+2
+00:00:05.680 --> 00:00:11.840
+<v John Donvan>everybody. I'm John Donvan. I wear the office of moderator in chief. We're in New York City at a club called Racket
+
+3
+00:00:11.840 --> 00:00:17.199
+<v John Donvan>New York City. Normally a music venue, but we have taken it over to hold a debate in a place that happens to stand
+
+4
+00:00:17.199 --> 00:00:23.359
+<v John Donvan>just a mile or so from a historic site. The tavern where in 1783 George
+
+5
+00:00:23.359 --> 00:00:29.439
+<v John Donvan>Washington said farewell to his troops after leading them to victory in the American Revolution. Appropriately close
+
+6
+00:00:29.439 --> 00:00:35.840
+<v John Donvan>given why we are here today and what we are debating. But before we get to that, I want to remind you that around the
+
+7
+00:00:35.840 --> 00:00:44.079
+<v John Donvan>time of the war's end, there were calls made for George Washington to be given a crown and proclaimed king, king of the
+
+8
+00:00:44.079 --> 00:00:50.079
+<v John Donvan>new United States. It was a proposal that came from some of the officers who served under him. They were serious
+
+9
+00:00:50.079 --> 00:00:57.280
+<v John Donvan>about it. They were concerned that the operation of the United States pre-constitution was revealing all
+
+10
+00:00:57.280 --> 00:01:02.399
+<v John Donvan>kinds of disorder and confusion. But they didn't get very much traction with
+
+11
+00:01:02.399 --> 00:01:09.840
+<v John Donvan>the idea, even though they felt a strong hand was needed to take over. Washington himself was a very, very big
+
+12
+00:01:09.840 --> 00:01:17.280
+<v John Donvan>no on the whole concept. His words about it were, humanity revolts at the idea.
+
+13
+00:01:17.280 --> 00:01:24.400
+<v John Donvan>This revulsion, it's fair to say, toward one-man rule, one-person rule, towards extreme concentration of power, also
+
+14
+00:01:24.400 --> 00:01:30.320
+<v John Donvan>guided the drafters of the Constitution, which still governs us today. James Madison wrote in the Federalist Papers,
+
+15
+00:01:30.320 --> 00:01:37.759
+<v John Donvan>the accumulation of all powers in the same hands may justly be pronounced the very definition of tyranny. And so, we
+
+16
+00:01:37.759 --> 00:01:43.119
+<v John Donvan>have the system that we have. Nobody says that it's perfect, but we've all
+
+17
+00:01:43.119 --> 00:01:48.159
+<v John Donvan>been taught from a very early age to believe that it's pretty good. And
+
+18
+00:01:48.159 --> 00:01:54.399
+<v John Donvan>far better than the alternative, especially if that alternative is dictatorship. Well, one of our debaters takes issue
+
+19
+00:01:54.399 --> 00:02:01.200
+<v John Donvan>with that last premise. And his increasing influence in Silicon Valley and in some other policy circles has
+
+20
+00:02:01.200 --> 00:02:09.119
+<v John Donvan>been growing for some time. He was the subject of a lengthy piece in a New Yorker profile in June of 2025. In July,
+
+21
+00:02:09.119 --> 00:02:16.080
+<v John Donvan>Elon Musk reportedly consulted with him on the formation of a new political party. He's also been cited admiringly
+
+22
+00:02:16.080 --> 00:02:23.440
+<v John Donvan>by the current US Vice President JD Vance. His argument of record is that the American system of governance, our
+
+23
+00:02:23.440 --> 00:02:31.360
+<v John Donvan>republic that we consider to be in many aspects democratic or guided by democratic values, has failed and that
+
+24
+00:02:31.360 --> 00:02:37.040
+<v John Donvan>it's time for a form of dictatorship as the best solution for what ails the
+
+25
+00:02:37.040 --> 00:02:43.040
+<v John Donvan>American body politic. You're about to meet him and to hear his arguments. You'll also meet his opponent, who is
+
+26
+00:02:43.040 --> 00:02:49.120
+<v John Donvan>raring to tell you all that he thinks is wrong with such thinking. But allow me first to spell out the question which is
+
+27
+00:02:49.120 --> 00:02:56.720
+<v John Donvan>up for debate. It is this. Should the US be ruled by a CEO dictator?
+
+28
+00:02:56.720 --> 00:03:02.400
+<v John Donvan>Let's meet our debaters. Arguing that the answer to that question should be yes, I want to welcome Curtis Yarvin.
+
+29
+00:03:02.400 --> 00:03:08.879
+<v John Donvan>Curtis Yarvin is a computer scientist and political philosopher. He's had many blogs over the years, including
+
+30
+00:03:08.879 --> 00:03:16.400
+<v John Donvan>one under the pseudonym Mencius Moldbug and most recently his Substack Gray Mirror. Yarvin has experience as a CEO.
+
+31
+00:03:16.400 --> 00:03:21.519
+<v John Donvan>He founded a startup called Tlon that developed a software called Urbit. And although he departed that company in
+
+32
+00:03:21.519 --> 00:03:27.680
+<v John Donvan>2019, he returned last year. He is here with us now to debate and make his argument. Curtis, welcome to Open to
+
+33
+00:03:27.680 --> 00:03:34.319
+<v John Donvan>Debate. [Applause]
+
+34
+00:03:34.319 --> 00:03:40.080
+<v John Donvan>And here to argue the other side, that the US should not be ruled by a CEO dictator, I want to welcome Glen Weyl.
+
+35
+00:03:40.080 --> 00:03:46.159
+<v John Donvan>Glen is the founder of the Plurality Institute and a board member of the organization RadicalxChange
+
+36
+00:03:46.159 --> 00:03:52.239
+<v John Donvan>Foundation. He's been widely recognized for being a pioneer in the field of digital democracy and he is currently
+
+37
+00:03:52.239 --> 00:03:58.480
+<v John Donvan>founder and research lead of Microsoft Research Plural Technology Collaboratory, which is aimed at making
+
+38
+00:03:58.480 --> 00:04:05.120
+<v John Donvan>sure that technologies are a force for diversity and democracy in the world. Glen, welcome to Open to Debate.</v> <v Glen Weyl>Thank
+
+39
+00:04:05.120 --> 00:04:10.959
+<v Glen Weyl>you.</v> <v John Donvan>If the two of you could just for a
+
+40
+00:04:10.959 --> 00:04:17.199
+<v John Donvan>moment come center stage, I just want to do a little bit of stagecraft and ask you to shake hands to get us started.
+
+41
+00:04:17.199 --> 00:04:21.000
+<v John Donvan>Thank you. Double-handed.
+
+42
+00:04:22.960 --> 00:04:29.120
+<v John Donvan>Let's get to our opening statements in our opening round. And this is where each of our debaters has the floor exclusively to himself for a few minutes
+
+43
+00:04:29.120 --> 00:04:35.759
+<v John Donvan>to explain their position. Curtis, you are up first. You again are arguing that the US should be ruled by a CEO
+
+44
+00:04:35.759 --> 00:04:41.520
+<v John Donvan>dictator. Here's your chance, please, to tell us why.</v> <v Curtis Yarvin>Thank you so much, guys, for being here this beautiful New York
+
+45
+00:04:41.520 --> 00:04:48.479
+<v Curtis Yarvin>fall evening. So I have a proposal here which many people would
+
+46
+00:04:48.479 --> 00:04:54.960
+<v Curtis Yarvin>find instinctively anathema, horrifying, strange, exotic,
+
+47
+00:04:54.960 --> 00:05:02.000
+<v Curtis Yarvin>weird. And to me, when I look at the weirdness of this proposal as perceived
+
+48
+00:05:02.000 --> 00:05:09.199
+<v Curtis Yarvin>by the mind of the ordinary person at this time in the 21st century, I think
+
+49
+00:05:09.199 --> 00:05:15.919
+<v Curtis Yarvin>it's sort of a sign, in a way, of how far away from reality
+
+50
+00:05:15.919 --> 00:05:22.800
+<v Curtis Yarvin>the mass mind of the 21st century is. And I'd like to explain that by simply
+
+51
+00:05:22.800 --> 00:05:29.600
+<v Curtis Yarvin>starting, and this may sound a little bit nerdy, but if you replace "government" with
+
+52
+00:05:29.600 --> 00:05:37.280
+<v Curtis Yarvin>"X" and you say the question is, should X — where X is not X the company, but yes
+
+53
+00:05:37.280 --> 00:05:44.400
+<v Curtis Yarvin>also X the company — well, where X is any endeavor requiring
+
+54
+00:05:44.400 --> 00:05:50.479
+<v Curtis Yarvin>the cooperation of a large or even small number of people?
+
+55
+00:05:50.479 --> 00:05:55.600
+<v Curtis Yarvin>And the question is, should this group of people who are trying to get
+
+56
+00:05:55.600 --> 00:06:01.759
+<v Curtis Yarvin>something done be coordinated by a single central group, organization, or
+
+57
+00:06:01.759 --> 00:06:08.240
+<v Curtis Yarvin>a central structure? The answer is almost always yes. And so, for example,
+
+58
+00:06:08.240 --> 00:06:16.080
+<v Curtis Yarvin>you probably have an iPhone or a clone iPhone. If you look at the box that that iPhone came in, it says designed by
+
+59
+00:06:16.080 --> 00:06:22.319
+<v Curtis Yarvin>Apple in California, made in China. Okay, by my account, that is two
+
+60
+00:06:22.319 --> 00:06:29.600
+<v Curtis Yarvin>monarchies, Apple and China, and two one-party states, China and California. Now
+
+61
+00:06:29.600 --> 00:06:36.400
+<v Curtis Yarvin>if we look at the difference between how the organizations of China and California, both of which are sort of
+
+62
+00:06:36.400 --> 00:06:41.840
+<v Curtis Yarvin>governing structures, operate, we see very clearly that the
+
+63
+00:06:41.840 --> 00:06:50.400
+<v Curtis Yarvin>government of California, the organization of Sacramento, could never have created the iPhone. Imagine Caltrans,
+
+64
+00:06:50.400 --> 00:06:57.919
+<v Curtis Yarvin>the California Department of Transportation, being asked to create an electric car. This idea is absurd. It is
+
+65
+00:06:57.919 --> 00:07:03.599
+<v Curtis Yarvin>preposterous. It is out of reality. And so we see that basically all of the
+
+66
+00:07:03.599 --> 00:07:09.360
+<v Curtis Yarvin>things we use at all times are made by these strange things called corporations.
+
+67
+00:07:09.360 --> 00:07:15.599
+<v Curtis Yarvin>Corporations are monarchies. Sometimes they're a diarchy in Silicon Valley. Sometimes we'll do co-founders, but they
+
+68
+00:07:15.599 --> 00:07:21.199
+<v Curtis Yarvin>are all monarchies. Capitalism is the system of little monarchies, little
+
+69
+00:07:21.199 --> 00:07:27.599
+<v Curtis Yarvin>kingdoms that solve all these beautiful problems for us. If we look
+
+70
+00:07:27.599 --> 00:07:33.840
+<v Curtis Yarvin>for example again China, strangely enough, China is also a monarchy under
+
+71
+00:07:33.840 --> 00:07:39.599
+<v Curtis Yarvin>the beneficent leadership of its ruler Xi Jinping. Not necessarily a huge Xi Jinping
+
+72
+00:07:39.599 --> 00:07:44.960
+<v Curtis Yarvin>fan, but if you walk around New York City and you walk around Shanghai, you'll see some differences. For
+
+73
+00:07:44.960 --> 00:07:50.160
+<v Curtis Yarvin>example, in Shanghai, you're about as likely to be attacked by a tiger as by
+
+74
+00:07:50.160 --> 00:07:56.240
+<v Curtis Yarvin>another human being. In New York, that is not the case. And so what we see is
+
+75
+00:07:56.240 --> 00:08:03.039
+<v Curtis Yarvin>that actually across — not only is this the norm for all effective
+
+76
+00:08:03.039 --> 00:08:08.479
+<v Curtis Yarvin>organizational structures — go see a movie, it has a director, this is called
+
+77
+00:08:08.479 --> 00:08:13.919
+<v Curtis Yarvin>theory. What is our theory? It's monarchism. Go to a restaurant, a
+
+78
+00:08:13.919 --> 00:08:19.120
+<v Curtis Yarvin>restaurant has a chef. Monarchism. Again, you'll find structures that are
+
+79
+00:08:19.120 --> 00:08:24.400
+<v Curtis Yarvin>oligarchical in nature, and collective decision-making structures are very
+
+80
+00:08:24.400 --> 00:08:30.560
+<v Curtis Yarvin>unusual in human history, even in the history of government. Essentially, that
+
+81
+00:08:30.560 --> 00:08:36.719
+<v Curtis Yarvin>monarchy is the norm is completely accepted up until 250 years ago. And so
+
+82
+00:08:36.719 --> 00:08:42.479
+<v Curtis Yarvin>when we basically see, oh, Hitler, tyranny, despotism, and so forth,
+
+83
+00:08:42.479 --> 00:08:49.519
+<v Curtis Yarvin>the thing we have to bear in mind is that we are looking at monarchy in the age of democracy. And so the question is,
+
+84
+00:08:49.519 --> 00:08:57.680
+<v Curtis Yarvin>what is going on inside this 250-year bubble — this bubble of very
+
+85
+00:08:57.680 --> 00:09:04.080
+<v Curtis Yarvin>different ideas about government. When we look at this period, do we seem to see governments that work really, really
+
+86
+00:09:04.080 --> 00:09:09.920
+<v Curtis Yarvin>well? Have we found the mystery of that? I really don't think
+
+87
+00:09:09.920 --> 00:09:15.440
+<v Curtis Yarvin>so. Actually, when we look at the technology available to government
+
+88
+00:09:15.440 --> 00:09:21.120
+<v Curtis Yarvin>today and we look at what a poor job they do, and then we look at a pre-modern
+
+89
+00:09:21.120 --> 00:09:27.519
+<v Curtis Yarvin>government which had 1/50th as many employees per capita, we see actually
+
+90
+00:09:27.519 --> 00:09:33.200
+<v Curtis Yarvin>no, we don't seem to have discovered something new and more effective here. So how did we even get here? Like what
+
+91
+00:09:33.200 --> 00:09:38.960
+<v Curtis Yarvin>are we doing here? Because this is not normal.</v> <v John Donvan>Thank you, Curtis Yarvin.
+
+92
+00:09:38.960 --> 00:09:45.360
+[Applause] <v John Donvan>Glen, you are up next. You disagree. You believe the US should not be ruled
+
+93
+00:09:45.360 --> 00:09:50.399
+<v John Donvan>by a CEO dictator. Your chance to tell us why.</v> <v Glen Weyl>Thank you, John. Before we get
+
+94
+00:09:50.399 --> 00:09:55.680
+<v Glen Weyl>started, I just want to express my gratitude to Open to Debate for putting together this really important
+
+95
+00:09:55.680 --> 00:10:02.240
+<v Glen Weyl>exchange. Yeah, round of applause. And I also have to admit to some
+
+96
+00:10:02.240 --> 00:10:10.880
+<v Glen Weyl>trepidation about encountering Mr. Yarvin in person. I've long respected him as being one of the most influential
+
+97
+00:10:10.880 --> 00:10:17.040
+<v Glen Weyl>figures of our time intellectually, and responsible as much as anyone for some of the challenges that we're
+
+98
+00:10:17.040 --> 00:10:23.360
+<v Glen Weyl>facing. And in the face of that fear, I have to say that the
+
+99
+00:10:23.360 --> 00:10:30.720
+<v Glen Weyl>easy approach to confronting someone who has called for most Americans to be put in solitary confinement and for our
+
+100
+00:10:30.720 --> 00:10:38.000
+<v Glen Weyl>billionaires to be expropriated would be moral scorn. But I think confronting it in that way would be a disservice to all
+
+101
+00:10:38.000 --> 00:10:43.120
+<v Glen Weyl>the people who found his arguments so persuasive. And so instead, I want to meet him on the ground that he stands
+
+102
+00:10:43.120 --> 00:10:49.440
+<v Glen Weyl>on, the grounds he just occupied, of historical experience, because as an economist and political scientist, if
+
+103
+00:10:49.440 --> 00:10:56.320
+<v Glen Weyl>there's anything that I've learned from study after study, it's how consistently democracies outperform autocracies both
+
+104
+00:10:56.320 --> 00:11:02.079
+<v Glen Weyl>on average and in the stability of the growth that they deliver. And it's been found to be causal. Transitioning
+
+105
+00:11:02.079 --> 00:11:07.760
+<v Glen Weyl>to democracy increases income by 20% in the long run. And if we look beyond
+
+106
+00:11:07.760 --> 00:11:15.519
+<v Glen Weyl>the average to the extreme cases, it becomes even clearer. Almost all of the miracles of the last century
+
+107
+00:11:15.519 --> 00:11:22.240
+<v Glen Weyl>have occurred under relatively democratic systems, with all their flaws, against the backdrop of general tyranny.
+
+108
+00:11:22.240 --> 00:11:30.959
+<v Glen Weyl>Places like Japan and India, Estonia and Ireland, Botswana and Mauritius.
+
+109
+00:11:30.959 --> 00:11:36.240
+<v Glen Weyl>And even the exceptions that Mr. Yarvin loves to point to generally prove the
+
+110
+00:11:36.240 --> 00:11:41.839
+<v Glen Weyl>rule. Places like Chile, China, and Singapore actually had their greatest
+
+111
+00:11:41.839 --> 00:11:47.519
+<v Glen Weyl>success during periods of relative pluralism or as they transitioned towards democracy. While almost all of
+
+112
+00:11:47.519 --> 00:11:55.120
+<v Glen Weyl>the greatest disasters of the last hundred years happened under iron dictatorships, places like Eritrea,
+
+113
+00:11:55.120 --> 00:12:02.000
+<v Glen Weyl>North Korea, Iran, Afghanistan, and so on. And if we look beyond the narrow
+
+114
+00:12:02.000 --> 00:12:07.920
+<v Glen Weyl>field of economics, it becomes even clearer, because even for their income levels, democracies dramatically
+
+115
+00:12:07.920 --> 00:12:13.440
+<v Glen Weyl>outperform autocracies in extending human life, progressing science,
+
+116
+00:12:13.440 --> 00:12:18.639
+<v Glen Weyl>preserving the peace, extending their own stability, protecting the
+
+117
+00:12:18.639 --> 00:12:24.880
+<v Glen Weyl>environment, reducing social inequalities, and on and on and on. The past quarter millennium, the only broad
+
+118
+00:12:24.880 --> 00:12:32.160
+<v Glen Weyl>and consistent period of improvements in living standards and reduction in violence in human history, occurred as
+
+119
+00:12:32.160 --> 00:12:38.079
+<v Glen Weyl>democracy spread around the world. Now, Mr. Yarvin will likely blame the failures of dictatorship on a poor
+
+120
+00:12:38.079 --> 00:12:44.320
+<v Glen Weyl>choice of CEO, or on too many checks on their power. But I think if recent experience and history teach us
+
+121
+00:12:44.320 --> 00:12:51.519
+<v Glen Weyl>anything, it's how hard it is to find someone who absolute power does not absolutely corrupt. Take Elon Musk for
+
+122
+00:12:51.519 --> 00:12:59.120
+<v Glen Weyl>For years, Mr. Yarvin and the people around him have held him up as the perfect CEO monarch. And yet, given
+
+123
+00:12:59.120 --> 00:13:05.360
+<v Glen Weyl>something like that opportunity earlier this year, he was so mired in personal distractions, amateurism, and
+
+124
+00:13:05.360 --> 00:13:13.120
+<v Glen Weyl>administrative chaos that his own agency became something of a murderous clown show. Can we really blame that on
+
+125
+00:13:13.120 --> 00:13:20.079
+<v Glen Weyl>too many checks and balances? Mr. Yarvin held up corporations
+
+126
+00:13:20.079 --> 00:13:26.079
+<v Glen Weyl>for you, and I respect corporations as well, but let's be clear, unlike Mr. Yarvin, I've actually worked
+
+127
+00:13:26.079 --> 00:13:32.639
+<v Glen Weyl>for the last decade for one of the most successful in history, and I can tell you that success at that scale does not come
+
+128
+00:13:32.639 --> 00:13:37.680
+<v Glen Weyl>from an iron fist. It comes from multistakeholder feedback, transparency
+
+129
+00:13:37.680 --> 00:13:43.440
+<v Glen Weyl>and decentralization of power. So
+
+130
+00:13:43.440 --> 00:13:49.120
+<v Glen Weyl>Mr. Yarvin is definitely right about one thing. Our democracies are in crisis. Their people are divided against
+
+131
+00:13:49.120 --> 00:13:56.000
+<v Glen Weyl>themselves and have lost faith, and they're stuck in outmoded forms. That's why I've devoted my career to radically
+
+132
+00:13:56.000 --> 00:14:02.560
+<v Glen Weyl>updating democracies for the digital age. And that effort is bearing fruit. In young and innovative democracies like
+
+133
+00:14:02.560 --> 00:14:08.320
+<v Glen Weyl>Estonia and Taiwan, we see the adoption of digital technologies resulting in
+
+134
+00:14:08.320 --> 00:14:15.519
+<v Glen Weyl>social cohesion, resilience against disasters like pandemics, and rapid economic growth. And more mature
+
+135
+00:14:15.519 --> 00:14:24.000
+<v Glen Weyl>democracies like Japan, India and Brazil are taking notice and showing us all how
+
+136
+00:14:24.000 --> 00:14:29.680
+<v Glen Weyl>a mature adult deals with challenges, which is with humility, determination
+
+137
+00:14:29.680 --> 00:14:37.360
+<v Glen Weyl>and a growth mindset. Those are far better approaches for us to follow than the childish fantasy that if we just act
+
+138
+00:14:37.360 --> 00:14:42.639
+<v Glen Weyl>out enough, Big Daddy will come and rescue us from all of our problems. Thank you.
+
+139
+00:14:42.639 --> 00:14:49.600
+<v John Donvan>Thank you very much. [Applause] I just want to review what I think I've
+
+140
+00:14:49.600 --> 00:14:56.320
+<v John Donvan>heard our two debaters say. Curtis Yarvin is arguing that U.S. government is working very, very poorly, that it's
+
+141
+00:14:56.320 --> 00:15:02.639
+<v John Donvan>doing a poor job of delivering order and prosperity, that the mass mind as
+
+142
+00:15:02.639 --> 00:15:08.160
+<v John Donvan>he said has lost touch with reality, and that reality as he explains it is that to get something done you do need a
+
+143
+00:15:08.160 --> 00:15:14.800
+<v John Donvan>central figure. He cites corporations that we're all familiar with as examples of where this principle is in
+
+144
+00:15:14.800 --> 00:15:20.880
+<v John Donvan>operation, in ways that benefit society in terms of the products that they deliver, that solve problems and
+
+145
+00:15:20.880 --> 00:15:28.800
+<v John Donvan>also add to prosperity. Glen Weyl agrees that our democracy is in crisis, but he also says that by most metrics
+
+146
+00:15:28.800 --> 00:15:33.920
+<v John Donvan>and by most examples, historically, democracies outperform autocracies
+
+147
+00:15:33.920 --> 00:15:41.120
+<v John Donvan>economically and also socially. He says there's been a correlation over the last 250 years between the spread of democracies and human progress. And also
+
+148
+00:15:41.120 --> 00:15:46.880
+<v John Donvan>he points out that the choice of some individual to have the sort of absolute power is not going to end well because
+
+149
+00:15:46.880 --> 00:15:52.800
+<v John Donvan>power always corrupts. So we're going to have a discussion. As much as
+
+150
+00:15:52.800 --> 00:15:58.320
+<v John Donvan>possible, I'd like to segment things into smaller chunks so we can take things piece by piece. So I'm asking for
+
+151
+00:15:58.320 --> 00:16:06.480
+<v John Donvan>your permission to interrupt you. I also want to tell you our rules are no personal attacks, no relentless
+
+152
+00:16:06.480 --> 00:16:11.759
+<v John Donvan>repetition of talking points, please stay on point, and please listen to what each other is actually saying. And I
+
+153
+00:16:11.759 --> 00:16:18.000
+<v John Donvan>will enforce those rules dictatorially.
+
+154
+00:16:18.000 --> 00:16:24.320
+<v Curtis Yarvin>Good to have a strong leader.</v> <v John Donvan>Yes. And so the debate is conceded.
+
+155
+00:16:24.320 --> 00:16:31.199
+<v John Donvan>[Laughter] Curtis, I want to come to you since Glen was the last person to speak,
+
+156
+00:16:31.199 --> 00:16:37.040
+<v John Donvan>but you're making the case for corporations as a model of how
+
+157
+00:16:37.040 --> 00:16:43.440
+<v John Donvan>how it works. A lot of people would say that living in a society is not living
+
+158
+00:16:43.440 --> 00:16:49.600
+<v John Donvan>in a corporation, that it's just a different animal, and that there
+
+159
+00:16:49.600 --> 00:16:56.240
+<v John Donvan>there your opponent also made the point that within a corporation he's worked in, that decision-making has often not been
+
+160
+00:16:56.240 --> 00:17:01.519
+<v John Donvan>the result of a single strong leader. But if you can — first of all, Glen has worked at
+
+161
+00:17:01.519 --> 00:17:08.240
+<v John Donvan>Microsoft, which is what we call a big co — it's not exactly a startup. How much revenue have your efforts returned to
+
+162
+00:17:08.240 --> 00:17:14.558
+<v John Donvan>Microsoft, Glen? How much money have you made for them?</v> <v Curtis Yarvin>I think the way Urbit—
+
+163
+00:17:14.559 --> 00:17:19.000
+<v Audience member>Please. No. Leave
+
+164
+00:17:20.000 --> 00:17:26.400
+<v Audience member>the... out. Please leave. Leave. Please leave. Please leave. Get out. Get
+
+165
+00:17:26.400 --> 00:17:33.280
+<v Audience member>out. Please. You do not represent us. Please leave. We're here to have a civil
+
+166
+00:17:33.280 --> 00:17:36.280
+<v Audience member>debate.
+
+167
+00:17:44.160 --> 00:17:48.039
+<v Audience member>We don't want you.
+
+168
+00:17:55.050 --> 00:17:58.180
+[Applause]
+
+169
+00:18:00.900 --> 00:18:08.000
+[Applause] <v John Donvan>All right. Off.
+
+170
+00:18:08.000 --> 00:18:14.080
+<v John Donvan>Thank you, security. Can you reset the clock a little bit for that?
+
+171
+00:18:14.080 --> 00:18:19.679
+<v John Donvan>Yeah. Yeah. How much did we lose? About two and a half minutes, I think. Thank you very much.</v> <v Curtis Yarvin>It's good. It's— No, I think we learned
+
+172
+00:18:19.679 --> 00:18:25.280
+<v Curtis Yarvin>things. I think we learned things. Because that's what's left of
+
+173
+00:18:25.280 --> 00:18:31.520
+<v Curtis Yarvin>progressivism in America today. And, all right. All right. We don't need
+
+174
+00:18:31.520 --> 00:18:38.799
+<v Curtis Yarvin>to go down that path right now.</v> <v John Donvan>All right. How much did you make for Microsoft was the question.</v> <v Glen Weyl>Yeah. So there's this interesting idea
+
+175
+00:18:38.799 --> 00:18:44.000
+<v Glen Weyl>that I learned about when I was a kid called teamwork. And the idea of teamwork is that a
+
+176
+00:18:44.000 --> 00:18:49.600
+<v Glen Weyl>bunch of different people play different roles, and that makes it hard to attribute things to individual
+
+177
+00:18:49.600 --> 00:18:55.280
+<v Glen Weyl>performance.</v> <v John Donvan>So your lab is essentially kind of a — not exactly a cash cow for Microsoft
+
+178
+00:18:55.280 --> 00:19:01.600
+<v John Donvan>like, you're not under, like, revenue disappoint. What's your point though?</v> <v Glen Weyl>My point is that basically Microsoft
+
+179
+00:19:01.600 --> 00:19:06.720
+<v Glen Weyl>at the scale that it's actually acts a lot more like a government. It's very
+
+180
+00:19:06.720 --> 00:19:12.160
+<v Glen Weyl>unlike the Silicon Valley startup scene that is very competitive that I come
+
+181
+00:19:12.160 --> 00:19:19.600
+<v Glen Weyl>from. Actually, Google has become very similar. It's a company with basically one sort of giant cash cow that is very
+
+182
+00:19:19.600 --> 00:19:25.280
+<v Glen Weyl>reminiscent of like a tax flow, and so you're essentially running a
+
+183
+00:19:25.280 --> 00:19:31.760
+<v Glen Weyl>research lab that is really not part of capitalism.</v> <v John Donvan>So I could see us spending a lot of time on this side
+
+184
+00:19:31.760 --> 00:19:39.200
+<v John Donvan>of the conversation, and what I really wanted to get to in my question to Curtis was, is the body
+
+185
+00:19:39.200 --> 00:19:47.600
+<v John Donvan>politic — is political society like a corporation, or are there differences? In other words, does the notion of a CEO
+
+186
+00:19:47.600 --> 00:19:54.320
+<v John Donvan>and shareholders, etc. apply to governance of a nation?
+
+187
+00:19:54.320 --> 00:20:00.240
+<v Curtis Yarvin>I mean, I do not think that there is a sharp or categorical distinction between these things. I
+
+188
+00:20:00.240 --> 00:20:05.679
+<v Curtis Yarvin>think as things grow in size, as they grow in power, they become more and more
+
+189
+00:20:05.679 --> 00:20:11.520
+<v Curtis Yarvin>like an organization that needs to be disciplined by democracy,
+
+190
+00:20:11.520 --> 00:20:17.039
+<v Curtis Yarvin>multistakeholder feedback, etc. So I actually have no particular objection to
+
+191
+00:20:17.039 --> 00:20:22.720
+<v Curtis Yarvin>running a debate with a strong leader, to running an early stage startup with a strong leader. All those things make
+
+192
+00:20:22.720 --> 00:20:28.720
+<v Curtis Yarvin>sense, and in fact, many democratic theorists like John Dewey talk precisely about the necessity of doing that. The
+
+193
+00:20:28.720 --> 00:20:35.919
+<v Curtis Yarvin>problem that they have is when something gets very big, when it's very hard for people to leave, where there are very few alternatives, it becomes
+
+194
+00:20:35.919 --> 00:20:43.120
+<v Curtis Yarvin>very problematic to run it as a dictatorship.</v> <v John Donvan>How do you feel about Franklin Roosevelt?
+
+195
+00:20:43.120 --> 00:20:49.200
+<v Curtis Yarvin>I think there are good and bad things about Franklin Roosevelt. I mean, Franklin Roosevelt did some, I think
+
+196
+00:20:49.200 --> 00:20:54.559
+<v Curtis Yarvin>things I think were generally positive contributions, and I think he did some things that were really awful, and
+
+197
+00:20:54.559 --> 00:20:59.679
+<v Curtis Yarvin>that the checks on his power that came both from the Supreme Court and from the Republican party were critical to
+
+198
+00:20:59.679 --> 00:21:07.120
+<v Curtis Yarvin>disciplining some of the worst, though not all of the worst. So, the internment of the Japanese that he did was a horrible thing that was
+
+199
+00:21:07.120 --> 00:21:14.400
+<v Curtis Yarvin>not corrected by any of those institutions, and that's a stain on our country. Well, I have a lot of criticisms of FDR,
+
+200
+00:21:14.400 --> 00:21:19.520
+<v Curtis Yarvin>but I think it's hard to deny that this was a single individual running a very
+
+201
+00:21:19.520 --> 00:21:25.679
+<v Curtis Yarvin>very large organization. And I think that when you look at, there's a saying essentially Microsoft is a
+
+202
+00:21:25.679 --> 00:21:32.559
+<v Curtis Yarvin>corporation in essentially peacetime mode, and it can become more oligarchical. You sort of consistently confuse democracy
+
+203
+00:21:32.559 --> 00:21:40.080
+<v Curtis Yarvin>with oligarchy, which is something I'd like to get into at a certain point, but certainly that company was
+
+204
+00:21:40.080 --> 00:21:45.520
+<v Curtis Yarvin>created by actually really two monarchs, Gates and Ballmer. And if you think of
+
+205
+00:21:45.520 --> 00:21:51.520
+<v Curtis Yarvin>Steve Ballmer as having a collegial style, like I don't know what to tell you, man. You know, these—
+
+206
+00:21:51.520 --> 00:21:57.760
+<v Glen Weyl>Could I respond to that point?</v> <v Curtis Yarvin>Please.</v> <v Glen Weyl>Because, as you may know, I joined Microsoft at the same time that
+
+207
+00:21:57.760 --> 00:22:03.280
+<v Glen Weyl>Satya Nadella became president. And he was known specifically to become CEO. He
+
+208
+00:22:03.280 --> 00:22:09.280
+<v Glen Weyl>was known specifically for having overcome a lot of the challenges that the company faced in the last decade
+
+209
+00:22:09.280 --> 00:22:14.320
+<v Glen Weyl>because of exactly those issues. He made a centerpiece of his time there,
+
+210
+00:22:14.320 --> 00:22:19.440
+<v Glen Weyl>decentralization and cultural change to make sure that we included everyone, and
+
+211
+00:22:19.440 --> 00:22:25.840
+<v Glen Weyl>since that time Microsoft's value has increased — I don't know if anyone's tracking it, I haven't seen the latest numbers — something like 20 times during
+
+212
+00:22:25.840 --> 00:22:31.840
+<v Glen Weyl>the previous period; it declined slightly. So certainly I'm not saying that means Ballmer
+
+213
+00:22:31.840 --> 00:22:37.600
+<v Glen Weyl>wasn't a great leader. He was, in many ways. But there are many styles at a company, not all of which are
+
+214
+00:22:37.600 --> 00:22:44.720
+<v Curtis Yarvin>dictatorship, that have had a lot of economic success. Sure, but the thing is, if you compare the way Microsoft works to the way, say, the
+
+215
+00:22:44.720 --> 00:22:51.039
+<v Curtis Yarvin>Department of State works, or the Department of Energy works, you'll see that the level of oligarchy, even at a
+
+216
+00:22:51.039 --> 00:22:58.080
+<v Curtis Yarvin>defense contractor, even in a nominally private company, the level of process and bureaucracy. If you compare
+
+217
+00:22:58.080 --> 00:23:04.799
+<v Curtis Yarvin>Microsoft to a startup, Google today to a startup, it's like 10x the process, 10x the bureaucracy. You look at the
+
+218
+00:23:04.799 --> 00:23:09.840
+<v Curtis Yarvin>federal government, you've got another 100x on top of that.</v> <v Glen Weyl>Yeah. So, I don't
+
+219
+00:23:09.840 --> 00:23:16.400
+<v Glen Weyl>think there's anywhere that operates without process. Having a dictator is a process. Having a
+
+220
+00:23:16.400 --> 00:23:21.760
+<v Glen Weyl>Microsoft, there's a process for everything. In other places, the question is are they effective processes
+
+221
+00:23:21.760 --> 00:23:27.120
+<v Glen Weyl>or are they failed processes. And I think it takes a process to beat a process.</v> <v Curtis Yarvin>Do you know that the concept of mission
+
+222
+00:23:27.120 --> 00:23:34.480
+<v Curtis Yarvin>orders is used, for example, in the military? It's the idea that basically you shouldn't micromanage — that this
+
+223
+00:23:34.480 --> 00:23:40.480
+<v Curtis Yarvin>is a German, originally military, concept. The captain says to the lieutenant, take that hill. He doesn't say how to take
+
+224
+00:23:40.480 --> 00:23:48.960
+<v Curtis Yarvin>that hill. And I think that for people who haven't had direct contact with Washington, the level of distance — not
+
+225
+00:23:48.960 --> 00:23:56.480
+<v Curtis Yarvin>just Washington, but any modern Western government — from that basic principle of operation is so far away that you can't
+
+226
+00:23:56.480 --> 00:24:03.679
+<v Curtis Yarvin>even grasp it. This is why it is so inconceivable that the government of California could make an electric car.</v> <v Glen Weyl>I
+
+227
+00:24:03.679 --> 00:24:09.120
+<v Glen Weyl>actually strongly agree with your point about delegation of authority, decentralization of power, giving people
+
+228
+00:24:09.120 --> 00:24:14.480
+<v Glen Weyl>the ability to make decisions on things. That's why I'm a little bit confused by your proposal to put
+
+229
+00:24:14.480 --> 00:24:19.919
+<v Glen Weyl>cryptographic locks on every gun of everyone in the military, controlled directly by the CEO dictator. How does
+
+230
+00:24:19.919 --> 00:24:25.120
+<v Glen Weyl>that give people the ability to achieve their mission without—</v> <v Curtis Yarvin>Well, unless their mission is a military
+
+231
+00:24:25.120 --> 00:24:31.279
+<v Curtis Yarvin>coup. You know, like — this is used by nuclear — used in nuclear weapons
+
+232
+00:24:31.279 --> 00:24:37.760
+<v Curtis Yarvin>today. It's called a permissive action link. It was put in place so that General Jack D. Ripper couldn't
+
+233
+00:24:37.760 --> 00:24:44.320
+<v Curtis Yarvin>launch a nuclear strike on the Soviet Union by himself. And so, I don't think you disagree with the idea
+
+234
+00:24:44.320 --> 00:24:50.000
+<v Curtis Yarvin>that the president is commander-in-chief of the military.</v> <v John Donvan>Curtis, again, drawing a distinction
+
+235
+00:24:50.000 --> 00:24:55.600
+<v John Donvan>between corporation and political society.</v> <v Curtis Yarvin>Let me answer that in more detail, in a way, because — let me get back to your
+
+236
+00:24:55.600 --> 00:25:03.679
+<v Curtis Yarvin>original—</v> <v John Donvan>Well, let me put it to you this way.</v> <v Curtis Yarvin>Yes. In a corporation, the people are employees or their customers. In our
+
+237
+00:25:03.679 --> 00:25:09.120
+<v Curtis Yarvin>system, the people are voters.</v> <v John Donvan>What do people in this — what would people be
+
+238
+00:25:09.120 --> 00:25:16.000
+<v John Donvan>socially in terms of their political power or aspirations under CEO
+
+239
+00:25:16.000 --> 00:25:21.520
+<v John Donvan>dictator? Your plan is that there would be one election in which the president who says, I'm going to run for
+
+240
+00:25:21.520 --> 00:25:26.559
+<v John Donvan>office. I'm going to be a dictator. You don't get to do anything else for another four years. I'm in charge. There
+
+241
+00:25:26.559 --> 00:25:32.880
+<v John Donvan>won't be any more elections. There won't be any government that doesn't answer to me. There won't be any media that doesn't answer to me. There won't be any
+
+242
+00:25:32.880 --> 00:25:39.440
+<v John Donvan>university that doesn't answer to me. What are the people in your vision?</v> <v Curtis Yarvin>The people in my vision actually have
+
+243
+00:25:39.440 --> 00:25:47.679
+<v Curtis Yarvin>They have about the same amount of power that they have now, which is basically none. So if you look, for example, at the—
+
+244
+00:25:47.679 --> 00:25:53.679
+<v Curtis Yarvin>I think one of the most consequential policies of our democracy is mass
+
+245
+00:25:53.679 --> 00:25:59.120
+<v Curtis Yarvin>immigration. This policy has never been popular
+
+246
+00:25:59.120 --> 00:26:04.720
+<v Curtis Yarvin>in any country. It is completely top-down driven, and people feel that they
+
+247
+00:26:04.720 --> 00:26:10.559
+<v Curtis Yarvin>have no voice in it. And they're really entirely right — they actually have no voice in it. If you look at, basically,
+
+248
+00:26:10.559 --> 00:26:15.840
+<v Curtis Yarvin>the way that public opinion works in our democracy, you see the sort of
+
+249
+00:26:15.840 --> 00:26:21.919
+<v Curtis Yarvin>remarkable pattern in which public opinion is not a final cause, as people want it to be.</v><v John Donvan>So what is their status? Are they
+
+250
+00:26:21.919 --> 00:26:27.279
+<v John Donvan>employees of the government?</v><v Curtis Yarvin>They're subjects. This has been basically the principle of the
+
+251
+00:26:27.279 --> 00:26:32.480
+<v Curtis Yarvin>law of nations, well known for thousands of years. They were only
+
+252
+00:26:32.480 --> 00:26:38.480
+<v Curtis Yarvin>attempted to be revised in the 18th century. They're subjects. As Charles the First said, there's a clean
+
+253
+00:26:38.480 --> 00:26:44.799
+<v Curtis Yarvin>difference between a subject and a sovereign. They're subjects.</v><v John Donvan>And the thing is — let me get your point — that they
+
+254
+00:26:44.799 --> 00:26:49.919
+<v John Donvan>would be subjects. I just want to take that to you, for your response, to that change in status — that we would all
+
+255
+00:26:49.919 --> 00:26:56.400
+<v John Donvan>become subjects — unless one of us gets to be the same.</v><v Curtis Yarvin>It's actually the real status. It's just that we're pretending.</v><v John Donvan>I hear you on that, but the
+
+256
+00:26:56.400 --> 00:27:02.559
+<v John Donvan>pretense would end.</v><v Curtis Yarvin>I just think it's important that we be clear about what it means to be a subject, because in some context
+
+257
+00:27:02.559 --> 00:27:08.960
+<v Curtis Yarvin>you're a subject of the King of England, you know that you have all kinds of rights — Magna Carta, etc.</v><v Glen Weyl>Mr. Yarvin has
+
+258
+00:27:08.960 --> 00:27:15.840
+<v Glen Weyl>repeatedly said that he believes anyone's wealth should be able to be expropriated if they are a concern to
+
+259
+00:27:15.840 --> 00:27:23.120
+<v Glen Weyl>the positions of the regime. Fact check — is that correct?</v><v Curtis Yarvin>No.</v><v Glen Weyl>Okay, so you wrote — I'm happy to
+
+260
+00:27:23.120 --> 00:27:28.720
+<v Glen Weyl>quote at length. I have your essay from March where you tried to clarify
+
+261
+00:27:28.720 --> 00:27:36.320
+<v Glen Weyl>precisely your perspective about this, but you said that the billionaire's money was just on a
+
+262
+00:27:36.320 --> 00:27:41.840
+<v Glen Weyl>computer somewhere, and that root access should be seized by the sovereign, and that it should be limited until it
+
+263
+00:27:41.840 --> 00:27:47.440
+<v Glen Weyl>wasn't any concern. So that's essentially—</v><v Curtis Yarvin>Yes, of course, sovereignty is
+
+264
+00:27:47.440 --> 00:27:52.720
+<v Curtis Yarvin>absolute. Sovereignty is absolute today — essentially, a court can issue
+
+265
+00:27:52.720 --> 00:28:00.720
+<v Curtis Yarvin>an order saying, "You, the billionaire, don't have any money anymore, you are a subject of that court." The idea
+
+266
+00:28:00.720 --> 00:28:08.320
+<v Curtis Yarvin>that the law rules, in some sense, is the sort of 17th-century British idea that
+
+267
+00:28:08.320 --> 00:28:14.559
+<v Curtis Yarvin>is sort of really completely contrary to political science. Sovereignty is conserved — if the US Supreme
+
+268
+00:28:14.559 --> 00:28:21.279
+<v Curtis Yarvin>Court says that you have to hang upside down by your feet from this lighting, you're going to have to do it.
+
+269
+00:28:21.279 --> 00:28:27.120
+<v Curtis Yarvin>So, everyone actually is—</v><v Glen Weyl>I don't think that's the case, but I just want—</v><v Curtis Yarvin>Everyone actually is—</v><v Glen Weyl>I want to make clear just a
+
+270
+00:28:27.120 --> 00:28:34.880
+<v Glen Weyl>few other aspects, because that's the billionaires — on the other side. He's said that
+
+271
+00:28:34.880 --> 00:28:41.360
+<v Glen Weyl>when this sovereign arrives, that they should round up anyone who's receiving government assistance and put them into
+
+272
+00:28:41.360 --> 00:28:48.480
+<v Glen Weyl>solitary confinement with a virtual simulation of social interaction, so that it can be determined
+
+273
+00:28:48.480 --> 00:28:53.840
+<v Glen Weyl>whether they deserve to have—</v><v John Donvan>Just to get a fact check, as you're the source.</v><v Glen Weyl>I'm happy to read, I'm happy to
+
+274
+00:28:53.840 --> 00:29:00.640
+<v Glen Weyl>read the quote if you'd like. I have a whole set of quotes on these matters.</v><v Curtis Yarvin>You may read your attack
+
+275
+00:29:00.640 --> 00:29:07.120
+<v Curtis Yarvin>quotes if you like. What I would say is, essentially, let me
+
+276
+00:29:07.120 --> 00:29:12.399
+<v Curtis Yarvin>contextualize that, if you will. The way — I actually have quite a long context if
+
+277
+00:29:12.399 --> 00:29:17.440
+<v Curtis Yarvin>you want. I don't believe in quoting people out of context. So I've preserved the
+
+278
+00:29:17.440 --> 00:29:23.279
+<v Curtis Yarvin>whole thing, and you should all feel free to go and look — we can hear it, basically, if there's time. But essentially, what I'm
+
+279
+00:29:23.279 --> 00:29:29.200
+<v Curtis Yarvin>saying, "solitary confinement" is a sort of strange way to put this.</v><v Glen Weyl>Well, you're the one who used those
+
+280
+00:29:29.200 --> 00:29:35.840
+<v Glen Weyl>words. What I'm saying—</v><v Curtis Yarvin>No, I didn't mean solitary.</v><v Glen Weyl>You literally used the word solitary.</v><v Curtis Yarvin>I meant that for actual prisoners.
+
+281
+00:29:35.840 --> 00:29:41.600
+<v Curtis Yarvin>No, what I meant is that, basically, there's—</v><v Glen Weyl>Go ahead, do you want to—</v><v Curtis Yarvin>Do you want to—</v><v Glen Weyl>No, you did not use it for actual
+
+282
+00:29:41.600 --> 00:29:49.039
+<v Glen Weyl>prisoners. You actually used it precisely. I'm very happy to read this for you. So, he says, a large
+
+283
+00:29:49.039 --> 00:29:54.240
+<v Glen Weyl>number of residents are effectively dependents of the state — for example, those who receive housing subsidies.
+
+284
+00:29:54.240 --> 00:30:00.480
+<v Glen Weyl>These people need to be repurposed, reprocessed, to determine whether they can be members of a productive society.
+
+285
+00:30:00.480 --> 00:30:05.679
+<v Glen Weyl>Establish relocation centers with a high degree of personal discipline. Modern
+
+286
+00:30:05.679 --> 00:30:11.760
+<v Glen Weyl>technology can realize the ideal of 19th-century penological reformers: universal solitary confinement. In the
+
+287
+00:30:11.760 --> 00:30:16.799
+<v Glen Weyl>21st century, adequate social interaction may be delivered electronically — individualized cells.
+
+288
+00:30:16.799 --> 00:30:24.000
+<v Glen Weyl>Okay.</v><v John Donvan>Because there's a lot there, all right.</v><v Curtis Yarvin>So, yes. So—
+
+289
+00:30:24.000 --> 00:30:29.440
+<v Glen Weyl>May you make it very clear that it's not criminals? You said entire slums should be
+
+290
+00:30:29.440 --> 00:30:34.720
+<v Curtis Yarvin>So, the proper way to, basically — let's contextualize this for a
+
+291
+00:30:34.720 --> 00:30:41.360
+<v Curtis Yarvin>moment. So, basically, you go around the world and you see a lot of people living in extremely inhumane
+
+292
+00:30:41.360 --> 00:30:47.039
+<v Curtis Yarvin>conditions. You don't disagree with that?</v><v Glen Weyl>I would agree with that.</v><v Curtis Yarvin>You would agree with that, right? And so the
+
+293
+00:30:47.039 --> 00:30:52.799
+<v Curtis Yarvin>question of how a technological society can basically take these people and
+
+294
+00:30:52.799 --> 00:30:59.120
+<v Curtis Yarvin>provide what is essentially a decent and human way of living is really
+
+295
+00:30:59.120 --> 00:31:04.240
+<v Curtis Yarvin>open to question, because our society has really not solved that. Is that correct
+
+296
+00:31:04.240 --> 00:31:09.360
+<v Curtis Yarvin>for, like, 6 billion people? So when we say, okay, how do human beings
+
+297
+00:31:09.360 --> 00:31:15.039
+<v Curtis Yarvin>live historically—</v><v Glen Weyl>Just to be clear, this was — you're advocating, for the United States, that anyone receiving housing
+
+298
+00:31:15.039 --> 00:31:20.320
+<v Glen Weyl>— this is — I mean, there's so many different kinds of
+
+299
+00:31:20.320 --> 00:31:26.159
+<v Glen Weyl>people in the United States. Although, you do talk in some of your writings about what should
+
+300
+00:31:26.159 --> 00:31:32.080
+<v Glen Weyl>be done with third-world people. You talk about Gaza, and the notion that all aid should be cut off. So that's
+
+301
+00:31:32.080 --> 00:31:39.519
+<v Glen Weyl>that's another example — let's, again, let's address this question of what
+
+302
+00:31:39.519 --> 00:31:45.679
+<v Glen Weyl>you're going to do with people who have essentially zero economic value
+
+303
+00:31:45.679 --> 00:31:50.960
+<v Glen Weyl>to the rest of humanity. You agree that there's a lot of zero-marginal-product human beings?</v><v Curtis Yarvin>No.
+
+304
+00:31:50.960 --> 00:31:57.760
+<v Glen Weyl>In the world, you don't? No, you don't — you don't agree with the idea of zero marginal product?</v><v Curtis Yarvin>I do not think that there are many zero
+
+305
+00:31:57.760 --> 00:32:02.880
+<v Curtis Yarvin>marginal product people out there. I think there may be people put in social circumstances that make it harder for
+
+306
+00:32:02.880 --> 00:32:09.200
+<v Curtis Yarvin>them to contribute productively to society.</v><v Glen Weyl>But what should happen? Let's say they're there — what are you saying should happen to them?
+
+307
+00:32:09.200 --> 00:32:14.559
+<v Curtis Yarvin>So, you've got—
+
+308
+00:32:14.559 --> 00:32:20.320
+<v Curtis Yarvin>When you have people, what do people need? They need social community. They
+
+309
+00:32:20.320 --> 00:32:25.840
+<v Curtis Yarvin>need, basically, to live in Dunbar-numbered-sized groups
+
+310
+00:32:25.840 --> 00:32:30.880
+<v Curtis Yarvin>because this is our evolved evolutionary environment. They need society. They
+
+311
+00:32:30.880 --> 00:32:36.320
+<v Curtis Yarvin>need purpose. They need meaning. They need work. These are the things that
+
+312
+00:32:36.320 --> 00:32:43.200
+<v Curtis Yarvin>human beings essentially need. Do you disagree with me on that?</v><v Glen Weyl>I mean, I might prioritize above that
+
+313
+00:32:43.200 --> 00:32:48.880
+<v Glen Weyl>love, connection to all these things, to the deity.</v><v Curtis Yarvin>Absolutely, absolutely. There are all
+
+314
+00:32:48.880 --> 00:32:56.159
+<v Curtis Yarvin>these things that people need. And the thing is that, basically, when you have the population of, basically, a
+
+315
+00:32:56.159 --> 00:33:03.279
+<v Curtis Yarvin>gigantic slum in, say, Angola — and you're an advocate of mass migration, I
+
+316
+00:33:03.279 --> 00:33:08.399
+<v Curtis Yarvin>believe — and so the idea that this is something that stays in Angola is not
+
+317
+00:33:08.399 --> 00:33:14.320
+<v Curtis Yarvin>something you believe in. You don't believe that people's human rights as a human being should depend on the GPS coordinates where they were born, do
+
+318
+00:33:14.320 --> 00:33:20.159
+<v Curtis Yarvin>you?</v><v Glen Weyl>Well, the first thing I would say is I don't think this has anything to do with whether you
+
+319
+00:33:20.159 --> 00:33:26.000
+<v Glen Weyl>can—</v><v Curtis Yarvin>You answer the question. Do you believe that your human rights as a human being should depend on the GPS
+
+320
+00:33:26.000 --> 00:33:31.039
+<v Curtis Yarvin>coordinates where you were born?</v><v Glen Weyl>I think probably yes, because I think that people
+
+321
+00:33:31.039 --> 00:33:36.320
+<v Glen Weyl>are part of communities and people—</v><v Curtis Yarvin>That's not — this is — can you, can you, can
+
+322
+00:33:36.320 --> 00:33:42.000
+<v Curtis Yarvin>you circle this directly? What I'm saying is that this problem is worldwide.
+
+323
+00:33:42.000 --> 00:33:48.720
+<v Curtis Yarvin>The problem of what to do with the slums of Kinshasa is worldwide. I don't see our
+
+324
+00:33:48.720 --> 00:33:54.720
+<v Curtis Yarvin>present oligarchy solving this problem.</v><v Glen Weyl>All right — has to do with the role of the United States.</v><v John Donvan>I think you've reached an
+
+325
+00:33:54.720 --> 00:34:00.320
+<v John Donvan>impasse on that point, or you're doing this. Let me bring this to
+
+326
+00:34:00.320 --> 00:34:05.840
+<v John Donvan>you, from the same article that your opponent is referring to. I found a
+
+327
+00:34:05.840 --> 00:34:11.679
+<v John Donvan>phrase that I found interesting, and it leads to a question. You were talking about what happens in that first week
+
+328
+00:34:11.679 --> 00:34:18.000
+<v John Donvan>after the monarch — king — is elected, and I'm quoting: "Ideally, within a week, every
+
+329
+00:34:18.000 --> 00:34:23.520
+<v John Donvan>law enforcement officer in America is wearing a red armband to show that he follows the new president's direct
+
+330
+00:34:23.520 --> 00:34:32.158
+<v John Donvan>unconditional command." To me that implies the expectation that there would be resistance from the public to
+
+331
+00:34:32.159 --> 00:34:38.158
+<v John Donvan>this agenda.</v><v Curtis Yarvin>We've seen the resistance.</v><v John Donvan>Do you anticipate
+
+332
+00:34:38.159 --> 00:34:43.839
+<v Curtis Yarvin>Yeah, good point.</v><v John Donvan>Do you anticipate a smooth transition? Do
+
+333
+00:34:43.839 --> 00:34:51.440
+<v John Donvan>you—</v><v Curtis Yarvin>I think that Americans have been depoliticized to an astounding degree. I think if you
+
+334
+00:34:51.440 --> 00:34:56.878
+<v Curtis Yarvin>look at the political intensity of the response to the first Trump
+
+335
+00:34:56.879 --> 00:35:02.560
+<v Curtis Yarvin>administration and the second Trump administration, where the second Trump administration is doing, by my book, very
+
+336
+00:35:02.560 --> 00:35:10.160
+<v Curtis Yarvin>little but clearly — easily 10 times as much as the first Trump administration — the response from people
+
+337
+00:35:10.160 --> 00:35:15.599
+<v Curtis Yarvin>like what we saw has been 10x less.</v><v Glen Weyl>And you also want to throw out the
+
+338
+00:35:15.599 --> 00:35:20.720
+<v Glen Weyl>current US legal system and, functionally, put all the
+
+339
+00:35:20.720 --> 00:35:27.520
+<v Glen Weyl>lawyers out there who have gone to law school in the United States out of relevance, because they won't know the new system.
+
+340
+00:35:27.520 --> 00:35:32.880
+<v Glen Weyl>The president is above the law, the monarch is above the law — right?
+
+341
+00:35:32.880 --> 00:35:39.599
+<v Curtis Yarvin>No, I prefer, basically, the system of Roman or civil law — essentially, a Napoleonic code.</v><v Glen Weyl>You want to abolish
+
+342
+00:35:39.599 --> 00:35:45.040
+<v Glen Weyl>the media, shut down their servers. What would happen to a debate program?
+
+343
+00:35:45.040 --> 00:35:52.720
+<v Curtis Yarvin>The debate program is just fine. I mean, the thing is that what we have in the existing media is
+
+344
+00:35:52.720 --> 00:35:58.240
+<v Curtis Yarvin>something that looks like a private institution but enjoys many, many
+
+345
+00:35:58.240 --> 00:36:05.359
+<v Curtis Yarvin>privileges of a government organization. So, for example, if you pick up a copy of the New York Times, you'll see
+
+346
+00:36:05.359 --> 00:36:10.800
+<v Curtis Yarvin>people are always like, "Should Peter Thiel compete with the New York Times?" I was talking once to
+
+347
+00:36:10.800 --> 00:36:17.520
+<v Curtis Yarvin>SPF's girlfriend, and she was like, "Maybe he should buy the New York Times," and I'm like, if you
+
+348
+00:36:17.520 --> 00:36:22.560
+<v Curtis Yarvin>buy the New York Times, it's completely useless, because if you buy the New York Times, either you're sponsoring the New
+
+349
+00:36:22.560 --> 00:36:28.640
+<v Curtis Yarvin>York Times the way Bezos is sponsoring the Post, or you're actually trying to mess with it, and everyone will quit. And
+
+350
+00:36:28.640 --> 00:36:36.640
+<v Curtis Yarvin>actually, if you look at the way the Times — which, by the way, is a fifth-generation hereditary monarchy—
+
+351
+00:36:36.640 --> 00:36:42.320
+<v Curtis Yarvin>if you look at the way that the New York Times is connected—</v><v Glen Weyl>You shouldn't assume I feel any way in
+
+352
+00:36:42.320 --> 00:36:47.680
+<v Glen Weyl>particular about the New York Times — I feel it's an amazing organization.</v><v Curtis Yarvin>But if you look at, if you
+
+353
+00:36:47.680 --> 00:36:52.800
+<v Curtis Yarvin>look at — let me finish for a sec — if you look at the way the Times is connected to the US government, you'll
+
+354
+00:36:52.800 --> 00:36:59.839
+<v Curtis Yarvin>notice something astounding, which is that easily two-thirds of the stories in the New York Times, on any given day,
+
+355
+00:36:59.839 --> 00:37:06.079
+<v Curtis Yarvin>basically contain information which is only available to the New York Times. They essentially contain information
+
+356
+00:37:06.079 --> 00:37:12.079
+<v Curtis Yarvin>that is stolen from the government, that is not released through ordinary channels, that is leaked, and everyone
+
+357
+00:37:12.079 --> 00:37:19.040
+<v Curtis Yarvin>considers this an ordinary and regular way of doing business. In fact, it's a subsidy, and it's a subsidy that prevents
+
+358
+00:37:19.040 --> 00:37:24.400
+<v Curtis Yarvin>anyone from competing with this agency. And if you basically called it an agency,
+
+359
+00:37:24.400 --> 00:37:29.839
+<v Curtis Yarvin>and you said, "Oh, this is actually part of the government," you'd be like, "Oh yeah, the Department of Information —
+
+360
+00:37:29.839 --> 00:37:36.240
+<v Curtis Yarvin>it's the most powerful organization in Washington." And so, abolishing that does not mean
+
+361
+00:37:36.240 --> 00:37:41.760
+<v Curtis Yarvin>abolishing debates.</v><v Glen Weyl>I mean, look, I think there's a lot of
+
+362
+00:37:41.760 --> 00:37:47.280
+<v Glen Weyl>interesting things to discuss about the New York Times and the way the media works and how leaking in the government works. I don't think it has anything to
+
+363
+00:37:47.280 --> 00:37:52.640
+<v Glen Weyl>do with whether one person should come in and control everything and stifle as much dissent as they feel like, or don't
+
+364
+00:37:52.640 --> 00:37:57.920
+<v John Donvan>feel like doing and put people in concentration camps. I mean, it just seems like those are very different
+
+365
+00:37:57.920 --> 00:38:03.359
+<v John Donvan>questions. I mean, media reform is like an interesting question that we can debate. It's not the topic we're debating.
+
+366
+00:38:03.359 --> 00:38:09.839
+<v John Donvan>How would you go about media reform? Because one of the things that you see in a lot of these different questions—I mean, I can answer your question if</v>
+<v Curtis Yarvin>you'd like.</v>
+
+367
+00:38:09.839 --> 00:38:14.880
+<v John Donvan>Well, you know what? I see your point. I see why you're making your case. You're making your case that all
+
+368
+00:38:14.880 --> 00:38:20.960
+<v John Donvan>of these changes need to be made because there are so many disparate power centers that you feel, I think, are
+
+369
+00:38:20.960 --> 00:38:27.200
+<v John Donvan>fundamentally corrupt, and you want to bring in one guy to clean it up and have absolute power for four years to do that. Your opponent made the point that
+
+370
+00:38:27.200 --> 00:38:33.280
+<v John Donvan>anybody who gets absolute power is going to be corrupted anyway by it. That there's just something about human nature, you can't avoid it. Can you take
+
+371
+00:38:33.280 --> 00:38:38.640
+<v John Donvan>that on?</v>
+<v Curtis Yarvin>Yeah, that's a famous aphorism of Lord Acton. I</v>
+
+372
+00:38:38.640 --> 00:38:44.880
+<v Curtis Yarvin>don't believe in it at all. I don't see how it applies to Frederick the Great, Elizabeth I. Actually, I
+
+373
+00:38:44.880 --> 00:38:50.079
+<v Curtis Yarvin>think that the truth is very much the opposite, which is that it's actually
+
+374
+00:38:50.079 --> 00:38:55.280
+<v Curtis Yarvin>partial power that corrupts, because the thing is, when you have an actual chief
+
+375
+00:38:55.280 --> 00:39:02.560
+<v Curtis Yarvin>executive who is aligned with the organization, he essentially has all of
+
+376
+00:39:02.560 --> 00:39:08.240
+<v Curtis Yarvin>that power. He doesn't need to say, "Oh, I'm going to do something that's going to harm the organization in order to get
+
+377
+00:39:08.240 --> 00:39:13.280
+<v Curtis Yarvin>more power." And so when you see basically a functioning nation state in
+
+378
+00:39:13.280 --> 00:39:18.320
+<v Curtis Yarvin>the days before democracy, the king essentially looked—yes, he looked at
+
+379
+00:39:18.320 --> 00:39:23.760
+<v Curtis Yarvin>Frederick the Great, absolutely—he wouldn't use the word CEO. He sees himself as the owner of the nation in a
+
+380
+00:39:23.760 --> 00:39:28.800
+<v Curtis Yarvin>way. And when the king is the owner of the nation, the assets of the king are
+
+381
+00:39:28.800 --> 00:39:34.320
+<v Curtis Yarvin>the land and the people of the country, and improving and maintaining those
+
+382
+00:39:34.320 --> 00:39:40.160
+<v Curtis Yarvin>assets and making those assets flourish is essentially his role. If you look
+
+383
+00:39:40.160 --> 00:39:46.800
+<v Curtis Yarvin>at the way basically the managers of China have gone about it, they say, "How are we going to increase the market cap
+
+384
+00:39:46.800 --> 00:39:53.040
+<v Curtis Yarvin>of China Inc.?" Well, we're going to make our people much more educated and much more productive and much more
+
+385
+00:39:53.040 --> 00:39:59.280
+<v Curtis Yarvin>industrious and all of these things. If you look at the managers of the United States of America, they are not thinking
+
+386
+00:39:59.280 --> 00:40:04.640
+<v Curtis Yarvin>that.</v>
+<v John Donvan>I just want to make the point, Curtis—and I don't think you've been doing this deliberately—but you've had a little bit more speaking
+
+387
+00:40:04.640 --> 00:40:09.839
+<v John Donvan>time than your opponent, and that's okay, but I want to give you a shot, a couple minutes,
+
+388
+00:40:09.839 --> 00:40:16.240
+<v John Donvan>respond to that. Because you often make this argument that the CEO owns everything, so they kind of want to maximize the value, etc. Their
+
+389
+00:40:16.240 --> 00:40:23.040
+<v Glen Weyl>interests are aligned. But the thing that confuses me about that is that I understand the notion that in a capitalist economy many
+
+390
+00:40:23.040 --> 00:40:28.079
+<v Glen Weyl>people are, to a significant extent, motivated by maximizing the value of their assets because they're a tiny part
+
+391
+00:40:28.079 --> 00:40:33.760
+<v Glen Weyl>of a giant system. And so kind of almost anything they want, they could get that way. But once you're like really
+
+392
+00:40:33.760 --> 00:40:38.880
+<v Glen Weyl>powerful, almost no one who's really wealthy spends most of their time
+
+393
+00:40:38.880 --> 00:40:45.119
+<v Glen Weyl>trying to mostly maximize their wealth. They do all kinds of other things. I mean, for example, if you have unconstrained power, imagine you have a
+
+394
+00:40:45.119 --> 00:40:51.119
+<v Glen Weyl>thing for kids. That's just your inclination, right? So how many kids should you be allowed to make your
+
+395
+00:40:51.119 --> 00:40:58.560
+<v Glen Weyl>personal—</v>
+<v Curtis Yarvin>How many cases of that in 2,000 years of European history, in
+
+396
+00:40:58.560 --> 00:41:05.520
+<v Curtis Yarvin>hundreds of kings, have you seen? I mean, because all of your examples, all of your examples of bad monarchs, are all
+
+397
+00:41:05.520 --> 00:41:10.720
+<v Curtis Yarvin>drawn from inside this democratic bubble. And I'd like to answer another point that you made there, which is why
+
+398
+00:41:10.720 --> 00:41:16.560
+<v Curtis Yarvin>do autocracies not thrive in democracy?</v>
+<v Glen Weyl>I just want to answer—</v>
+<v Curtis Yarvin>You're asking me a question and interrupting the
+
+399
+00:41:16.560 --> 00:41:23.520
+<v Curtis Yarvin>limited time that I've had. And I'm interested in understanding—like, about 75% of emperors of Rome, for example,
+
+400
+00:41:23.520 --> 00:41:29.440
+<v Curtis Yarvin>died not of natural causes.</v>
+<v Glen Weyl>So that's interesting.</v>
+<v Curtis Yarvin>It's interesting. And there's all kinds of colorful
+
+401
+00:41:29.440 --> 00:41:35.119
+<v Curtis Yarvin>tales about them. There was this monarch I remember in England who beheaded some people
+
+402
+00:41:35.119 --> 00:41:40.560
+<v Curtis Yarvin>and then got married to some, and then actually made everyone at gunpoint change their own religion in
+
+403
+00:41:40.560 --> 00:41:45.760
+<v Curtis Yarvin>order so he could do that.</v>
+<v Glen Weyl>And it's like President Obama didn't exactly do that during his time.</v>
+
+404
+00:41:45.760 --> 00:41:52.640
+<v Curtis Yarvin>No, but our oligarchy is so powerful that it makes people change the words that they use. Do you
+
+405
+00:41:52.640 --> 00:41:58.079
+<v Curtis Yarvin>capitalize the word Black? When you write the word Black, do you capitalize it?
+
+406
+00:41:58.079 --> 00:42:03.119
+<v Curtis Yarvin>African-American or Black?</v>
+<v Glen Weyl>I generally say Black. I don't really think about that.</v>
+<v Curtis Yarvin>You capitalize it. Do you</v>
+
+407
+00:42:03.119 --> 00:42:08.720
+<v Curtis Yarvin>capitalize it?</v>
+<v Glen Weyl>What does this have to do with—</v>
+<v Curtis Yarvin>Wait, wait, wait. Seriously, seriously, let me answer your question. Do you</v>
+
+408
+00:42:08.720 --> 00:42:16.160
+<v Curtis Yarvin>remember being told by power to change the way—</v>
+<v Glen Weyl>My point is, if a monarch had</v>
+
+409
+00:42:16.160 --> 00:42:21.280
+<v Glen Weyl>told you, rather than the New York Times telling you, to capitalize the B in Black,
+
+410
+00:42:21.280 --> 00:42:26.560
+<v Glen Weyl>and he had the ability to cut off my head, I wouldn't do that. And that's why I don't adopt all the trends in
+
+411
+00:42:26.560 --> 00:42:34.079
+<v Glen Weyl>linguistic stuff, and I'm happy to do that or not do that. There's someone who doesn't want to execute me for my choices.
+
+412
+00:42:34.079 --> 00:42:41.200
+<v Curtis Yarvin>No, they wouldn't execute you. They'd just end your career. And—
+
+413
+00:42:41.200 --> 00:42:46.240
+<v Curtis Yarvin>they'd just end your career. And how many times have you made a choice under the
+
+414
+00:42:46.240 --> 00:42:51.920
+<v Curtis Yarvin>pressure of this oligarchy to not say what you think? How many times
+
+415
+00:42:51.920 --> 00:42:57.119
+<v Curtis Yarvin>have you chosen, "Oh, I shouldn't say that"?</v>
+<v Glen Weyl>Well, I'll give you a good example. I
+
+416
+00:42:57.119 --> 00:43:02.880
+<v Glen Weyl>had a position on immigration that you were referring to earlier, which I've actually changed my mind on some, and I
+
+417
+00:43:02.880 --> 00:43:09.200
+<v Glen Weyl>went through a lot of heat, and yeah, that wasn't like the most fun experience of my life, but I learned some things from it. Didn't end my career. I didn't lose
+
+418
+00:43:09.200 --> 00:43:15.599
+<v Glen Weyl>my job. I've gone on to all sorts of other things. I've met different people. That's the great thing about a pluralistic society. There's all
+
+419
+00:43:15.599 --> 00:43:22.400
+<v Glen Weyl>these different little elements, and I'm really glad there isn't like one person in charge that if I cross them in some minor way can say, "Off with my
+
+420
+00:43:22.400 --> 00:43:28.560
+<v Glen Weyl>head"</v>
+<v Curtis Yarvin>as you relish saying that—strangely enough, there isn't one person in
+
+421
+00:43:28.560 --> 00:43:35.760
+<v Curtis Yarvin>charge, and yet the level of freedom that we have in this country is much lower than the level of freedom under
+
+422
+00:43:35.760 --> 00:43:42.000
+<v Curtis Yarvin>Frederick the Great, whose motto was, "They say what they want, I do what I want."
+
+423
+00:43:42.640 --> 00:43:49.119
+<v Glen Weyl>I mean, look, I don't know about making comparisons to periods that were
+
+424
+00:43:49.119 --> 00:43:54.880
+<v Glen Weyl>massively before we had any digital technology, etc. It's very,
+
+425
+00:43:54.880 --> 00:44:01.280
+<v Glen Weyl>very complicated—industrial technology, because it changes what can be monitored by a monarch. It
+
+426
+00:44:01.280 --> 00:44:07.599
+<v Glen Weyl>totally changes what's observable.</v>
+<v John Donvan>Curtis, the statement we often hear: nobody should be above the
+
+427
+00:44:07.599 --> 00:44:13.760
+<v John Donvan>law. The president should not be above the law. Your take on that?</v>
+<v Curtis Yarvin>So when you basically say, when
+
+428
+00:44:13.760 --> 00:44:22.560
+<v Curtis Yarvin>Charles I acknowledged that he was not above the law, he was shortly to lose his head. And if you essentially look at
+
+429
+00:44:22.560 --> 00:44:27.839
+<v Curtis Yarvin>pre-Anglo-American jurisprudence, you very clearly see
+
+430
+00:44:27.839 --> 00:44:32.880
+<v Curtis Yarvin>what's called the royal prerogative in English history, which Carl Schmitt
+
+431
+00:44:32.880 --> 00:44:38.480
+<v Curtis Yarvin>called the exception. And the exception essentially says that if the king is not
+
+432
+00:44:38.480 --> 00:44:46.240
+<v Curtis Yarvin>above the law, the law is above the king. And the law does not rule. Law cannot rule. People rule. And what you
+
+433
+00:44:46.240 --> 00:44:52.079
+<v Curtis Yarvin>said, when you said, "Okay, the law is above the king," you're actually saying these judges are above the king.
+
+434
+00:44:52.079 --> 00:44:58.880
+<v Curtis Yarvin>And you're creating a situation that classical political science called imperium in imperio, namely the
+
+435
+00:44:58.880 --> 00:45:05.680
+<v Curtis Yarvin>conflicting rule. You've created an instability, and that instability is going to lead to the victory of one side
+
+436
+00:45:05.680 --> 00:45:12.160
+<v Curtis Yarvin>or another.</v>
+<v Glen Weyl>What you're calling instability—I believe you used the phrase in the beginning, checks and balances.
+
+437
+00:45:12.160 --> 00:45:18.400
+<v Glen Weyl>I would call it even adaptability. Look, there's a hypothesis—it's very interesting that Mr. Yarvin puts forward often—that</v>
+<v Curtis Yarvin>you</v>
+
+438
+00:45:18.400 --> 00:45:24.000
+<v Glen Weyl>kind of carve things up, you have absolute dictators over everything, and then there's no violence. And we've tried this. I mean, there's historical
+
+439
+00:45:24.000 --> 00:45:29.520
+<v Glen Weyl>experience with this. In the 19th century there was Metternich, and he
+
+440
+00:45:29.520 --> 00:45:37.920
+<v Glen Weyl>did all this balance of power, etc., and it's very, very clear that we've had massive, massive reduction in
+
+441
+00:45:37.920 --> 00:45:43.920
+<v Glen Weyl>death since that period.</v>
+<v Curtis Yarvin>I mean, is it like—</v>
+<v Glen Weyl>That's right, that's—</v>
+<v Curtis Yarvin>—and from violence?</v>
+
+442
+00:45:43.920 --> 00:45:50.960
+<v Curtis Yarvin>Deaths and violence in the 20th century were the highest ever, and I know you blame that on your enemies, but</v>
+<v Glen Weyl>like even taking into account all of those things—</v>
+
+443
+00:45:50.960 --> 00:45:56.000
+<v Curtis Yarvin>There were—
+
+444
+00:45:56.000 --> 00:46:02.400
+<v Curtis Yarvin>first of all, there's massive technology that enabled more extermination.</v>
+<v Glen Weyl>But you attributed many
+
+445
+00:46:02.400 --> 00:46:08.640
+<v Glen Weyl>things to technology. But still, even putting that aside, still massively fewer violent deaths in the 20th century than
+
+446
+00:46:08.640 --> 00:46:14.960
+<v Curtis Yarvin>in the 20th century—World War I, World War II—what, you compare that to the
+
+447
+00:46:14.960 --> 00:46:20.160
+<v Curtis Yarvin>cabinet wars of the 18th century? Compare that century to the 20th century.</v>
+<v Glen Weyl>You're telling me
+
+448
+00:46:20.160 --> 00:46:26.800
+<v Glen Weyl>certainly after the end of World War II, the most democratic period in history—</v>
+
+449
+00:46:26.800 --> 00:46:32.560
+<v Curtis Yarvin>Well, conquering the entire world will do that. Conquering the entire world basically gives you world—</v>
+
+450
+00:46:32.560 --> 00:46:38.319
+<v Glen Weyl>I thought we had a rival during much of the 20th century.</v>
+<v Curtis Yarvin>Well, we had the Soviet Union, which
+
+451
+00:46:38.319 --> 00:46:45.359
+<v Curtis Yarvin>was in a way part of our empire and was certainly part of our alliance that conquered the world in 1945.
+
+452
+00:46:45.359 --> 00:46:50.800
+<v Glen Weyl>That's an interesting interpretation, that we were allied with the Soviet Union. That's an interesting interpretation,
+
+453
+00:46:50.800 --> 00:47:00.160
+<v Glen Weyl>that we were allied to the Soviet Union after 1945.</v>
+<v Curtis Yarvin>No, I didn't say after 1945. I said in 1945. And so essentially
+
+454
+00:47:00.160 --> 00:47:08.079
+<v Curtis Yarvin>our relationship with the Soviet Union was not like a relationship with Nazi Germany.</v>
+<v Glen Weyl>Like, you know,</v>
+
+455
+00:47:08.079 --> 00:47:13.760
+<v Glen Weyl>well, the Soviet Union didn't actually try to—</v>
+<v John Donvan>We're again exploring—we're</v>
+
+456
+00:47:13.760 --> 00:47:19.520
+<v John Donvan>again exploring different threads, and I'll let</v>
+<v Curtis Yarvin>me make them very—</v>
+<v John Donvan>No, I'm sorry. We need to take a break because of time.
+
+457
+00:47:19.520 --> 00:47:26.240
+<v John Donvan>It's now time to take some questions from the audience. And if you remember, I had mentioned
+
+458
+00:47:26.240 --> 00:47:33.520
+<v John Donvan>our protocols for asking questions. Thanks for bringing up the lights. I see somebody in the very far back row.
+
+459
+00:47:33.520 --> 00:47:38.960
+<v John Donvan>I'm looking at you. If you could stand up, we'd appreciate it if you would tell us your name and come out to the
+
+460
+00:47:38.960 --> 00:47:46.160
+<v John Donvan>aisle so that the mic can be held in front of you but not placed in your hand.</v>
+<v Connor>Hi, my name is Connor. I think that
+
+461
+00:47:46.160 --> 00:47:54.480
+<v Connor>we have an interesting kind of case study today for Mr. Yarvin's ideas in Bukele's El Salvador. And I'm
+
+462
+00:47:54.480 --> 00:48:00.000
+<v Connor>curious to hear what you would think about how, by transitioning into what is functionally a monarchy,
+
+463
+00:48:00.000 --> 00:48:07.280
+<v Connor>their quality of life seems to have improved substantially as a direct consequence of that, and if that has any
+
+464
+00:48:07.280 --> 00:48:13.119
+<v Connor>bearing on your thoughts on the broader topic of debate. [Applause]
+
+465
+00:48:13.119 --> 00:48:18.319
+<v John Donvan>Is that for him?</v>
+<v Glen Weyl>Yeah, it's a good question.
+
+466
+00:48:18.319 --> 00:48:23.760
+<v Glen Weyl>Nayib Bukele has dramatically reduced violence in El Salvador, and that's
+
+467
+00:48:23.760 --> 00:48:28.800
+<v Glen Weyl>been an incredible boon to the people there. Exactly how that happened and
+
+468
+00:48:28.800 --> 00:48:34.800
+<v Glen Weyl>in what way and for what reason is something that our understanding of is evolving a lot. There has been a lot of
+
+469
+00:48:34.800 --> 00:48:43.280
+<v Glen Weyl>evidence coming out that US intelligence services believe that he made a deal with many of the gangs
+
+470
+00:48:43.280 --> 00:48:50.640
+<v Glen Weyl>there, and what that ended up implying, and what the people got—it's a very complicated situation. I think
+
+471
+00:48:50.640 --> 00:48:56.559
+<v Glen Weyl>that Bukele is not anywhere near the kind of iron dictator that Mr. Yarvin
+
+472
+00:48:56.559 --> 00:49:01.599
+<v Glen Weyl>is advocating, and I think there are certainly examples of countries that
+
+473
+00:49:01.599 --> 00:49:07.440
+<v Glen Weyl>at least temporarily have had improvements in conditions through having a dictator. It's very rare. There
+
+474
+00:49:07.440 --> 00:49:13.119
+<v Glen Weyl>are many, many more examples of ones that have had total disasters, but there are certainly examples that have
+
+475
+00:49:13.119 --> 00:49:19.040
+<v Glen Weyl>gotten better. Chile is a great example. They had an elected Marxist government, and they had a dictator
+
+476
+00:49:19.040 --> 00:49:25.359
+<v Glen Weyl>temporarily, and it ended up—they transitioned back to democracy to better conditions. Bukele's had a lot of troubles
+
+477
+00:49:25.359 --> 00:49:32.559
+<v Glen Weyl>economically. So I think it's a mixed story. I don't think one has to believe that every case has
+
+478
+00:49:32.559 --> 00:49:38.240
+<v Glen Weyl>ever been bad in order to think that on average, and in the distribution,
+
+479
+00:49:38.240 --> 00:49:44.319
+<v Glen Weyl>democratic systems dramatically outperformed, which is your argument on the whole.</v>
+<v John Donvan>Okay. Yeah, I'd like to let you respond, Curtis.</v>
+<v Curtis Yarvin>I
+
+480
+00:49:44.319 --> 00:49:50.800
+<v Curtis Yarvin>think what's remarkable about Bukele is basically how little resistance he's experienced from the US government,
+
+481
+00:49:50.800 --> 00:49:58.000
+<v Curtis Yarvin>because I think that when you basically cherry-pick your examples of monarchies from the last 250 years,
+
+482
+00:49:58.000 --> 00:50:05.440
+<v Curtis Yarvin>you're basically dealing with—these autocracies are all enemies of the United States and Great Britain, and so
+
+483
+00:50:05.440 --> 00:50:13.119
+<v Curtis Yarvin>actually living in a unipolar order where you're essentially a rebel against that order, from Bukele to
+
+484
+00:50:13.119 --> 00:50:19.920
+<v Curtis Yarvin>the Kingdom of the Two Sicilies, which Gladstone called the negation of God. I think what's remarkable about Bukele is
+
+485
+00:50:19.920 --> 00:50:25.200
+<v Curtis Yarvin>that he's basically thumbed his nose at the United States and that's worked and</v>
+
+486
+00:50:25.200 --> 00:50:32.240
+<v Curtis Yarvin>that's allowed him to be an effective dictator. Another great example of that, of course, is Kagame in Rwanda, who we've</v>
+
+487
+00:50:32.240 --> 00:50:38.000
+<v Curtis Yarvin>allowed to govern the country out of sheer guilt from permitting that genocide. And again, I think the record</v>
+
+488
+00:50:38.000 --> 00:50:45.040
+<v Curtis Yarvin>shows that when you remove this factor of the US trying to destroy these evil autocracies in its global democratic</v>
+
+489
+00:50:45.040 --> 00:50:50.720
+<v Curtis Yarvin>jihad, they actually do quite well. And I think that that's the factor that explains the poor performance of</v>
+
+490
+00:50:50.720 --> 00:50:57.280
+<v Curtis Yarvin>autocracies since Waterloo.</v> <v John Donvan>Another question.</v> <v Glen Weyl>Well, I just want — can I respond to that point,</v>
+
+491
+00:50:57.280 --> 00:51:03.440
+<v Glen Weyl>because I think there are many, many dictatorships that were actually sponsored, and in many cases put in power,</v>
+
+492
+00:51:03.440 --> 00:51:09.119
+<v Glen Weyl>by the United States that had equally disastrous outcomes — in Central America, in South America. My wife actually</v>
+
+493
+00:51:09.119 --> 00:51:14.480
+<v Glen Weyl>happens to be an expert on these things. So I think there are definitely dictatorships that are maybe</v>
+
+494
+00:51:14.480 --> 00:51:22.400
+<v Glen Weyl>even worse that the US supported, and there — because on the average I think the US takes the right side in conflicts, but not always,</v>
+
+495
+00:51:22.400 --> 00:51:28.079
+<v Glen Weyl>more often than not.</v> <v Curtis Yarvin>Give me an example.</v> <v John Donvan>I'm going to move on for the sake of questions. If you could stand up and tell us your</v>
+
+496
+00:51:28.079 --> 00:51:34.319
+<v John Donvan>name, please.</v> <v Puja Ohlhaver>Thanks. Puja Ohlhaver.</v> <v Puja Ohlhaver>Mr. Yarvin, is there any</v>
+
+497
+00:51:34.319 --> 00:51:40.319
+<v Puja Ohlhaver>part of the Bill of Rights that you think is worth preserving?</v> <v Curtis Yarvin>Is there any part of the Bill of Rights</v>
+
+498
+00:51:40.319 --> 00:51:47.839
+<v Curtis Yarvin>that I think is worth preserving? I think the Bill of Rights is a very good set of principles for good</v>
+
+499
+00:51:47.839 --> 00:51:55.200
+<v Curtis Yarvin>governance in a lot of different ways. I think that essentially</v>
+
+500
+00:51:55.200 --> 00:52:01.359
+<v Curtis Yarvin>unfortunately we're in a world where the judiciary and the legislative are</v>
+
+501
+00:52:01.359 --> 00:52:06.720
+<v Curtis Yarvin>essentially at war against the executive principle, and unfortunately</v>
+
+502
+00:52:06.720 --> 00:52:14.800
+<v Curtis Yarvin>the way that that's been interpreted is kind of all or nothing, in an increasing way. And so I don't know if</v>
+
+503
+00:52:14.800 --> 00:52:20.160
+<v John Donvan>you mean, for example, the kind of 14th Amendment incorporation of the Bill of Rights to the states. Would you</v>
+
+504
+00:52:20.160 --> 00:52:28.000
+<v John Donvan>include that?</v> <v Curtis Yarvin>I think that the — you know, the whole situation of essentially trusting the courts to be apolitical</v>
+
+505
+00:52:28.000 --> 00:52:35.680
+<v Curtis Yarvin>actors is completely over. As Justice Sotomayor said, appeals courts are where policy is set. These</v>
+
+506
+00:52:35.680 --> 00:52:41.119
+<v Curtis Yarvin>are the most undemocratic elements of our society, and that's the way our government works.</v> <v John Donvan>Your answer is no.</v>
+
+507
+00:52:41.119 --> 00:52:48.240
+<v Curtis Yarvin>My answer is it's the whole system of rule of law that's an anachronism. So,</v>
+
+508
+00:52:48.240 --> 00:52:53.839
+<v John Donvan>so it's not just the Bill of Rights but the entirety of law that should be —</v> <v Curtis Yarvin>Yes. I think that actually the idea of</v>
+
+509
+00:52:53.839 --> 00:53:01.200
+<v Curtis Yarvin>law — because our judiciary has become so completely politicized, they</v>
+
+510
+00:53:01.200 --> 00:53:08.079
+<v Curtis Yarvin>have called the entire question of rule of law into question.</v> <v John Donvan>Final thought on this point?</v>
+
+511
+00:53:08.079 --> 00:53:15.200
+<v Glen Weyl>No, I — I mean, look, I think I'm glad that he's clear about what he believes.</v> <v John Donvan>Okay. I just want to say</v>
+
+512
+00:53:15.200 --> 00:53:21.440
+<v John Donvan>one thing. That question was fantastic in that it was like one sentence and it got us to a really interesting place.</v>
+
+513
+00:53:21.440 --> 00:53:27.839
+<v John Donvan>That's the model for how to do this. So thank you so much for doing it that way. Right in the center there. The mic's</v>
+
+514
+00:53:27.839 --> 00:53:35.680
+<v John Donvan>going to come to you if you could stand up.</v> <v Don>My name is Don. Question to both of</v>
+
+515
+00:53:35.680 --> 00:53:42.720
+<v Don>you.</v> <v John Donvan>Could you be a little louder, please?</v> <v Don>A question to both of you. My name is Don. Do we live in a democracy or an</v>
+
+516
+00:53:42.720 --> 00:53:48.400
+<v Don>autocracy?</v> <v Curtis Yarvin>We live absolutely in an autocracy,</v>
+
+517
+00:53:48.400 --> 00:53:53.440
+<v Curtis Yarvin>because — it's not an autocracy in the sense of a monarchy. It's an</v>
+
+518
+00:53:53.440 --> 00:54:00.160
+<v Curtis Yarvin>oligarchy. It's one of the three Aristotelian forms of government. And essentially until the Trump</v>
+
+519
+00:54:00.160 --> 00:54:06.559
+<v Curtis Yarvin>administration — and this is mostly even true of the Trump administration — the effect of voters on the actual</v>
+
+520
+00:54:06.559 --> 00:54:11.920
+<v Curtis Yarvin>operations of Washington is essentially minimal, and has been minimal for many,</v>
+
+521
+00:54:11.920 --> 00:54:19.119
+<v Curtis Yarvin>many years. And so I would say yes, we live in an oligarchy.</v> <v Glen Weyl>Look, I think a lot of the ways we</v>
+
+522
+00:54:19.119 --> 00:54:26.240
+<v Glen Weyl>talk about democracy do a real disservice to the idea. We get these things like "this is a total democracy," "this is like an imperfect</v>
+
+523
+00:54:26.240 --> 00:54:32.319
+<v Glen Weyl>democracy." I think that maybe the US is like a 0.01% democracy and other places are</v>
+
+524
+00:54:32.319 --> 00:54:38.640
+<v Glen Weyl>0.00001% democracy. I mean, democracy is an ideal. It's an aspiration. It's</v>
+
+525
+00:54:38.640 --> 00:54:44.319
+<v Glen Weyl>like — can we go fast? Well, we can't go the speed of light. We can't even go close to the speed of</v>
+
+526
+00:54:44.319 --> 00:54:50.559
+<v Glen Weyl>light, but we can go a little bit faster than we used to be able to go. And that's how I think about democracy — it's sort of the same way the Soviets</v>
+
+527
+00:54:50.559 --> 00:54:56.800
+<v Glen Weyl>thought about communism.</v> <v John Donvan>I'm sorry that I can't see everybody.</v>
+
+528
+00:54:56.800 --> 00:55:02.720
+<v John Donvan>I'm helping a little bit right down front 'cause you're near the front. Yes.</v>
+
+529
+00:55:02.720 --> 00:55:08.640
+<v John Donvan>And the mic's coming to you. If you could go to the aisle to your left.</v>
+
+530
+00:55:08.640 --> 00:55:14.800
+<v John Donvan>That's a lot of climbing over people. Sorry. Is there a raised hand over there? Okay.</v>
+
+531
+00:55:14.800 --> 00:55:20.800
+<v Dylan>Hi, I'm Dylan. This is a question for Mr. Yarvin. So, I'm building off</v>
+
+532
+00:55:20.800 --> 00:55:27.200
+<v Dylan>your earlier — you earlier brought up the companies Google and Microsoft</v>
+
+533
+00:55:27.200 --> 00:55:32.880
+<v Dylan>as these sort of degenerated, one might say, forms of bureaucratic</v>
+
+534
+00:55:32.880 --> 00:55:39.359
+<v Dylan>centralism. And I thought, you know, in opposition to bureaucratic centralism</v>
+
+535
+00:55:39.359 --> 00:55:46.480
+<v Dylan>we might say a Trotskyist would believe in permanent revolution. And how do you</v>
+
+536
+00:55:46.480 --> 00:55:53.119
+<v Dylan>approach the notion of absolute power without falling into this degenerated</v>
+
+537
+00:55:53.119 --> 00:55:58.319
+<v Dylan>form of bureaucratic centralism? Like, how is it possible for you, on the one</v>
+
+538
+00:55:58.319 --> 00:56:04.160
+<v Dylan>hand, to maintain this stasis in form while at the same time retaining the</v>
+
+539
+00:56:04.160 --> 00:56:10.319
+<v Dylan>energy of a startup?</v> <v Curtis Yarvin>Yeah, excellent, excellent question. I think that everything in human affairs</v>
+
+540
+00:56:10.319 --> 00:56:16.000
+<v Curtis Yarvin>needs to be under tension, and that's why I'd be — I think — a little bit disturbed by</v>
+
+541
+00:56:16.000 --> 00:56:22.720
+<v Curtis Yarvin>even the best design for a polity becoming global. I think actually</v>
+
+542
+00:56:22.720 --> 00:56:30.640
+<v Curtis Yarvin>history shows that the most generative times in human history have been periods of small competing city</v>
+
+543
+00:56:30.640 --> 00:56:37.920
+<v Curtis Yarvin>states — the Italian Renaissance, the Mediterranean before the Roman Empire — and so I think that that's</v>
+
+544
+00:56:37.920 --> 00:56:43.040
+<v Curtis Yarvin>sort of one force that basically provides discipline and control. I'm</v>
+
+545
+00:56:43.040 --> 00:56:48.160
+<v Curtis Yarvin>also basically not a believer in totally absolute monarchies. I'm a believer in</v>
+
+546
+00:56:48.160 --> 00:56:53.359
+<v Curtis Yarvin>what I call accountable monarchies, which is again exactly what you get with</v>
+
+547
+00:56:53.359 --> 00:57:00.559
+<v Curtis Yarvin>a modern corporation and its board of directors and shareholders. Or even what you get in the New York Times,</v>
+
+548
+00:57:00.559 --> 00:57:07.680
+<v Curtis Yarvin>and its class A shares controlled by descendants of the Sulzberger family, or even the Saudi monarchy, and, you know, the</v>
+
+549
+00:57:07.680 --> 00:57:12.720
+<v Curtis Yarvin>descendants of Ibn Saud. Those have proven to be very, very effective systems.</v>
+
+550
+00:57:12.720 --> 00:57:19.920
+<v Dylan>I guess my biggest question about that would be — you describe the notion of like some kind of election after some</v>
+
+551
+00:57:19.920 --> 00:57:26.480
+<v Dylan>period, and then I guess my question is, how do you organize a free and fair</v>
+
+552
+00:57:26.480 --> 00:57:31.520
+<v Dylan>election if you've eliminated all dissent, destroyed all civil society, and eliminated all media?</v>
+
+553
+00:57:31.520 --> 00:57:39.359
+<v Curtis Yarvin>So, good question. How do you organize a free and fair election in 2020 when you can't even report on</v>
+
+554
+00:57:39.359 --> 00:57:46.400
+<v Curtis Yarvin>Hunter Biden's laptop? I mean, you know, we already have this — there's no world</v>
+
+555
+00:57:46.400 --> 00:57:52.640
+<v Curtis Yarvin>with a fair and independent press.</v> <v Glen Weyl>What do you mean by such a thing? What do you mean by "free and fair election"?</v> <v Curtis Yarvin>Such a thing has never existed.</v>
+
+556
+00:57:52.640 --> 00:57:59.599
+<v Glen Weyl>Well, you used that word — you said "free and fair election."</v> <v Curtis Yarvin>Um, yes. And I believe that essentially</v>
+
+557
+00:57:59.599 --> 00:58:07.200
+<v Curtis Yarvin>every form of democracy in the modern world is a managed democracy. I believe that autocracies like Putin's — they hold</v>
+
+558
+00:58:07.200 --> 00:58:12.559
+<v Curtis Yarvin>elections in Russia. That's a managed democracy.</v> <v Glen Weyl>So you consider that a free and fair election?</v> <v Curtis Yarvin>No, I believe it's a managed democracy,</v>
+
+559
+00:58:12.559 --> 00:58:18.000
+<v Curtis Yarvin>but it's also a free and fair election. People are voting, and</v>
+
+560
+00:58:18.000 --> 00:58:23.760
+<v Curtis Yarvin>you know, essentially, that's what you mean by a free election.</v> <v Glen Weyl>I understand — there has never been an unmanaged democracy.</v>
+
+561
+00:58:23.760 --> 00:58:29.280
+<v John Donvan>That's really helpful.</v> <v Curtis Yarvin>There has never been — there has never been an unmanaged democracy. If you read,</v>
+
+562
+00:58:29.280 --> 00:58:34.400
+<v Curtis Yarvin>basically, for example, Walter Lippmann's Public Opinion — my god, the things</v>
+
+563
+00:58:34.400 --> 00:58:41.760
+<v Curtis Yarvin>they did in the '30s for an election. Americans voted for president not knowing that FDR used a wheelchair. They</v>
+
+564
+00:58:41.760 --> 00:58:47.520
+<v Curtis Yarvin>voted in 1940 for Willkie versus Roosevelt.</v> <v Glen Weyl>Well, he had been a Democrat</v>
+
+565
+00:58:47.520 --> 00:58:53.920
+<v Glen Weyl>until six months before the election, right?</v> <v Curtis Yarvin>And so what is this "free and fair election"? I know of no such thing,</v>
+
+566
+00:58:53.920 --> 00:59:00.079
+<v Curtis Yarvin>actually.</v> <v Glen Weyl>But you use that word.</v> <v Curtis Yarvin>So, the thing is, that is one of</v>
+
+567
+00:59:00.079 --> 00:59:05.760
+<v Curtis Yarvin>many imperfect ways of basically creating an accountability system. I think</v>
+
+568
+00:59:05.760 --> 00:59:10.880
+<v Glen Weyl>all the media and all major civil — political civil society organizations, including political parties — can be</v>
+
+569
+00:59:10.880 --> 00:59:15.920
+<v Glen Weyl>eliminated and we can still have a free and fair election?</v> <v Curtis Yarvin>Yes. Because today those structures are</v>
+
+570
+00:59:15.920 --> 00:59:21.119
+<v Curtis Yarvin>all completely synoptic. They all speak with entirely one voice. They are all</v>
+
+571
+00:59:21.119 --> 00:59:27.040
+<v Curtis Yarvin>within one —</v> <v John Donvan>To get clarification —</v> <v Curtis Yarvin>they are all within one echo chamber.</v> <v John Donvan>I'm going to go to another question. I</v>
+
+572
+00:59:27.040 --> 00:59:34.400
+<v John Donvan>kind of wish the protesters had stayed to ask a question rather than the thing. I can't see.</v>
+
+573
+00:59:34.400 --> 00:59:39.078
+<v John Donvan>Are there any women raising hands? 'Cause</v>
+
+574
+00:59:40.000 --> 00:59:43.000
+<v Audience member>Yeah.</v>
+
+575
+00:59:46.000 --> 00:59:51.520
+<v John Donvan>Yeah. Challenging question these days. Sir, I — okay. I was calling</v>
+
+576
+00:59:51.520 --> 00:59:58.599
+<v John Donvan>on you, but somebody else — yeah. Okay. Go ahead. If you could stand up.</v>
+
+577
+00:59:59.040 --> 01:00:04.400
+<v John Donvan>Your name, please.</v> <v Nidal>My name is Nidal. So, as someone with a little bit</v>
+
+578
+01:00:04.400 --> 01:00:10.319
+<v Nidal>of computer background just like you guys, my question is pretty simple. It's about this notion of</v>
+
+579
+01:00:10.319 --> 01:00:16.000
+<v Nidal>scale. So for you — do you think there is —</v> <v John Donvan>You're pointing to Curtis?</v>
+
+580
+01:00:16.000 --> 01:00:21.119
+<v Nidal>Yeah, yeah. Okay. Do you think there is any number or scale</v>
+
+581
+01:00:21.119 --> 01:00:28.799
+<v Nidal>at which dictatorship would work? Like, can we have a galactic dictator presiding over, like, 10 trillion people?</v>
+
+582
+01:00:28.799 --> 01:00:35.119
+<v Nidal>And for the other side, do you think there's some notion of scale at which dictatorship will work? For example, we —</v>
+
+583
+01:00:35.119 --> 01:00:40.319
+<v Curtis Yarvin>That's a good question, actually. I don't think there's any level at which hierarchical organizations fail to</v>
+
+584
+01:00:40.319 --> 01:00:45.920
+<v Curtis Yarvin>scale. When we look at Apple — what is it, 60,000 employees, 80,000 employees —</v>
+
+585
+01:00:45.920 --> 01:00:51.200
+<v Curtis Yarvin>Microsoft similar, Google similar, you know, Elon Musk and his various</v>
+
+586
+01:00:51.200 --> 01:00:57.839
+<v Curtis Yarvin>corporations probably has 50, 100,000 employees. That's more than enough to govern the world.</v>
+
+587
+01:00:57.839 --> 01:01:03.040
+<v Nidal>That's more than enough to govern the world, right?</v> <v Curtis Yarvin>I mean, we have a lot more people in government today, but</v>
+
+588
+01:01:03.040 --> 01:01:08.799
+<v Curtis Yarvin>that's because our governments are so terrible and inefficient. If you look at the ratios of civil service</v>
+
+589
+01:01:08.799 --> 01:01:16.000
+<v Curtis Yarvin>employees to people governed, the best ratios were probably under the Indian Raj — the Indian Civil Service</v>
+
+590
+01:01:16.000 --> 01:01:22.960
+<v Curtis Yarvin>governed hundreds of millions of people with like 2,300, 3,000 Englishmen, something like that. So</v>
+
+591
+01:01:22.960 --> 01:01:28.480
+<v Curtis Yarvin>yeah, actually I believe these systems don't have any trouble scaling.</v> <v Nidal>So you got the opposite question. Is</v>
+
+592
+01:01:28.480 --> 01:01:34.160
+<v Nidal>there a scale — is there a scale on the opposite end? I don't know, a commune</v>
+
+593
+01:01:34.160 --> 01:01:39.200
+<v Nidal>or something like that, where somebody could have sole authority over the</v>
+
+594
+01:01:39.200 --> 01:01:45.760
+<v Nidal>decisions?</v> <v Curtis Yarvin>Yeah, I mean, look, I have no problem at small scales with organizations that</v>
+
+595
+01:01:45.760 --> 01:01:51.280
+<v Curtis Yarvin>have strong and narrow leadership, because there's a lot of opportunity to leave. Now, if you have absolute control</v>
+
+596
+01:01:51.280 --> 01:01:56.319
+<v Curtis Yarvin>over those people, that becomes slavery, and I don't believe in that. I don't believe in having one person be able to</v>
+
+597
+01:01:56.319 --> 01:02:01.680
+<v Curtis Yarvin>cut off the heads of anyone, you know, in some organization, once they're in. But if they have a limited scope</v>
+
+598
+01:02:01.680 --> 01:02:08.319
+<v Curtis Yarvin>where they're allowed to manage the production of something or whatever, absolutely.</v> <v Glen Weyl>Who enforces those limits?</v>
+
+599
+01:02:08.319 --> 01:02:14.559
+<v Curtis Yarvin>Law.</v> <v Glen Weyl>Law? And how does that work?</v> <v Curtis Yarvin>It means that people have</v>
+
+600
+01:02:14.559 --> 01:02:20.079
+<v Curtis Yarvin>a general understanding of a set of moral principles. I mean, this is what Oliver Wendell Holmes wrote about,</v>
+
+601
+01:02:20.079 --> 01:02:27.359
+<v Curtis Yarvin>the common law. The common law, which is the opposite of civil law, and I think is one of the things that's made the US such a successful polity, as well</v>
+
+602
+01:02:27.359 --> 01:02:33.760
+<v Curtis Yarvin>as the UK — is based on the principle of what a jury would say, more or less. It's like, what is the common understanding of</v>
+
+603
+01:02:33.760 --> 01:02:39.680
+<v Curtis Yarvin>something. And yeah, the judges play a role, but juries are, I think, ultimately more important.</v> <v Glen Weyl>Have you ever been on a jury?</v>
+
+604
+01:02:39.680 --> 01:02:45.280
+<v Curtis Yarvin>Yes, I have. I have twice. Actually, it was a crazy experience.</v> <v Glen Weyl>Have you ever been involved in a lawsuit, a legal</v>
+
+605
+01:02:45.280 --> 01:02:50.720
+<v Glen Weyl>proceeding, anything like that?</v> <v Curtis Yarvin>Uh, once. Yeah.</v>
+
+606
+01:02:50.720 --> 01:02:57.200
+<v John Donvan>efficient and effective legal system?</v> <v Curtis Yarvin>I don't think the question is one of — I think it's a reasonable, I think it's</v>
+
+607
+01:02:57.200 --> 01:03:02.400
+<v Curtis Yarvin>quite a reasonable question. Like, does the system work well? I think it works a heck of a lot</v>
+
+608
+01:03:02.400 --> 01:03:07.440
+<v Curtis Yarvin>better than most other systems that have ever been used on that scale to address problems like that —</v>
+
+609
+01:03:07.440 --> 01:03:13.760
+<v Curtis Yarvin>the Napoleonic code, the Inquisitorial system.</v> <v John Donvan>How do you feel about the compromise?</v> <v Glen Weyl>I mean, there's massive evidence that</v>
+
+610
+01:03:13.760 --> 01:03:20.559
+<v Glen Weyl>common law systems outperform, in pretty much every metric,</v>
+
+611
+01:03:20.559 --> 01:03:26.799
+<v Glen Weyl>economic outcomes on average, civil law systems. There's a huge literature in economics about that.</v>
+
+612
+01:03:26.799 --> 01:03:32.640
+<v John Donvan>Curtis, your opponent mentioned slavery, and this reminds me that one of the things that is said about your</v>
+
+613
+01:03:32.640 --> 01:03:38.559
+<v John Donvan>viewpoint — and I just want to get this corrected for the record if it needs correction — is that you favorably</v>
+
+614
+01:03:38.559 --> 01:03:46.000
+<v John Donvan>cite Aristotle, that the relationship between master and slave is a natural human relationship. Do you know</v>
+
+615
+01:03:46.000 --> 01:03:52.720
+<v Curtis Yarvin>the etymology of the word "family"? It comes from the Latin "famulus," meaning slave. Actually, we use the word</v>
+
+616
+01:03:52.720 --> 01:03:58.799
+<v Curtis Yarvin>"emancipation," which comes from Roman law, for separating a minor from its</v>
+
+617
+01:03:58.799 --> 01:04:04.559
+<v Curtis Yarvin>parent, because actually the relationship between parent and minor is literally the same thing. If your</v>
+
+618
+01:04:04.559 --> 01:04:09.680
+<v Curtis Yarvin>15-year-old runs away, the fugitive child patrol will basically track him down and</v>
+
+619
+01:04:09.680 --> 01:04:16.480
+<v Curtis Yarvin>return him to you. And so we have this arbitrary division at 18 years of age where we say, "Oh, this</v>
+
+620
+01:04:16.480 --> 01:04:22.640
+<v John Donvan>kind of relationship is no." Do you feel you're sufficiently reading the room when you make</v>
+
+621
+01:04:22.640 --> 01:04:28.200
+<v John Donvan>this case?</v> <v Curtis Yarvin>I have no interest in reading the room.</v> <v John Donvan>Okay.</v>
+
+622
+01:04:31.760 --> 01:04:37.359
+<v John Donvan>Mr. Yarvin speaks for himself. I think this is going to be</v>
+
+623
+01:04:37.359 --> 01:04:40.759
+<v John Donvan>our last question.</v>
+
+624
+01:04:44.079 --> 01:04:51.280
+<v Charles>Charles. Is the current pattern of self-sorting and redistricting really</v>
+
+625
+01:04:51.280 --> 01:04:56.960
+<v Charles>squeezing moderate and dissenting voices out, which represents 43% of America,</v>
+
+626
+01:04:56.960 --> 01:05:02.599
+<v Charles>democracy at work, or the embracing of autocracy?</v>
+
+627
+01:05:03.760 --> 01:05:10.559
+<v John Donvan>Did you want me to comment on the redistricting?</v> <v Glen Weyl>I'm happy to comment on redistricting. I mean, look, I think there are an infinite number of flaws</v>
+
+628
+01:05:10.559 --> 01:05:16.480
+<v Glen Weyl>that I could go on forever about the way that our current democracy is working. Redistricting is one narrow aspect. I</v>
+
+629
+01:05:16.480 --> 01:05:22.079
+<v Glen Weyl>mean, there are so many infinitely better systems of voting that we could use. Certainly things like</v>
+
+630
+01:05:22.079 --> 01:05:28.160
+<v Glen Weyl>approval voting or ranked choice voting are a tiny step in a better direction to address some of the issues that you're</v>
+
+631
+01:05:28.160 --> 01:05:36.079
+<v Glen Weyl>talking about. Addressing the redistricting would be an even tinier step that I don't think really makes a very big difference, frankly. So I don't</v>
+
+632
+01:05:36.079 --> 01:05:41.839
+<v Glen Weyl>think, in the grand scheme of things, it's a major question. There's just so many greater improvements that we</v>
+
+633
+01:05:41.839 --> 01:05:47.760
+<v Glen Weyl>could make, and know how to make, and other countries have made. So anyways, I don't think</v>
+
+634
+01:05:47.760 --> 01:05:53.200
+<v Glen Weyl>it's a great development that you're describing, but it's not on the top of my list of things I would worry about.</v>
+
+635
+01:05:53.200 --> 01:06:00.480
+<v John Donvan>Curtis?</v> <v Curtis Yarvin>I would say people vote on the basis of lawn signs anyway. There's only one election where people actually</v>
+
+636
+01:06:00.480 --> 01:06:06.400
+<v Curtis Yarvin>know anything about the candidates or care about them — that's the presidential election. The way</v>
+
+637
+01:06:06.400 --> 01:06:12.400
+<v Curtis Yarvin>districts are drawn is simply a matter of advantage. We don't really have a</v>
+
+638
+01:06:12.400 --> 01:06:17.440
+<v Curtis Yarvin>system of consensus, collegial democracy in this country. We have a</v>
+
+639
+01:06:17.440 --> 01:06:24.000
+<v Curtis Yarvin>cold civil war.</v> <v John Donvan>And there's a woman over there.</v>
+
+640
+01:06:24.000 --> 01:06:31.680
+<v John Donvan>You wanted a woman. All right, that looks like one. All right, we're going to extend the—</v>
+
+641
+01:06:31.680 --> 01:06:36.799
+<v John Donvan>I hope this is a great question.</v> <v Audience member>Genuinely and conceptually, how can</v>
+
+642
+01:06:36.799 --> 01:06:41.640
+<v Audience member>totalitarianism</v>
+
+643
+01:06:42.000 --> 01:06:49.359
+<v Audience member>be effective when that's not what humans are —</v>
+
+644
+01:06:49.359 --> 01:06:55.599
+<v Audience member>it's not unified.</v> <v Glen Weyl>I don't have anything to say to that. It's not my position. So</v>
+
+645
+01:06:55.599 --> 01:07:00.960
+<v Glen Weyl>I would offer it to Mr. Yarvin.</v> <v Curtis Yarvin>Okay. So I would say that there is definitely</v>
+
+646
+01:07:00.960 --> 01:07:08.480
+<v Curtis Yarvin>a restless human striving for power. People want to matter. They want to be powerful. They want to be relevant.</v>
+
+647
+01:07:08.480 --> 01:07:15.839
+<v Curtis Yarvin>And we generally explain democracy as saying, "Oh, this desire for power leads to good government." I</v>
+
+648
+01:07:15.839 --> 01:07:22.720
+<v Curtis Yarvin>don't believe any of that. I would say that the sort of human striving for power is almost a sort of</v>
+
+649
+01:07:22.720 --> 01:07:29.839
+<v Curtis Yarvin>relic of a kind of Stone Age process. And what we see is that striving is fed by a lot of essentially</v>
+
+650
+01:07:29.839 --> 01:07:35.039
+<v Curtis Yarvin>pornographic things that convince people that they matter in relation to</v>
+
+651
+01:07:35.039 --> 01:07:41.680
+<v Curtis Yarvin>Washington, whereas in fact they actually don't.</v> <v John Donvan>Do you want to comment?</v> <v Glen Weyl>I mean, I would say that the time when striving for</v>
+
+652
+01:07:41.680 --> 01:07:48.240
+<v Glen Weyl>power that I've seen has led to the most destruction and chaos has been the hundreds of years of monarchy, in which</v>
+
+653
+01:07:48.240 --> 01:07:55.680
+<v Glen Weyl>there were constant civil wars and fights over transitions of power, as opposed to the extended periods —</v>
+
+654
+01:07:55.680 --> 01:08:01.039
+<v Glen Weyl>I mean, every study that you have shows that the</v>
+
+655
+01:08:01.039 --> 01:08:06.640
+<v Glen Weyl>average gap between civil violence over control of power under democracies</v>
+
+656
+01:08:06.640 --> 01:08:14.200
+<v Glen Weyl>is like an order of magnitude greater.</v> <v Curtis Yarvin>Yes, because your democracies are the Anglo-American Empire.</v>
+
+657
+01:08:14.880 --> 01:08:21.920
+<v John Donvan>Okay, one more.</v> <v Glen Weyl>No, no — San Marino has been a stable democracy for more than 1,250 years. It was</v>
+
+658
+01:08:21.920 --> 01:08:28.640
+<v Glen Weyl>the earliest democracy. The Helvetic Confederation that became Switzerland — it's not true that it was just</v>
+
+659
+01:08:28.640 --> 01:08:35.920
+<v Glen Weyl>under the Anglo-American Empire. Almost every case of extended regimes has</v>
+
+660
+01:08:35.920 --> 01:08:43.199
+<v Glen Weyl>been under some kind of democratic—</v> <v John Donvan>Okay, one more question. Standing with the mic already. Can you tell us your name, please?</v> <v Mia Winther Tamaki>Hi, my name is Mia Winther Tamaki. This</v>
+
+661
+01:08:43.199 --> 01:08:49.758
+<v Mia Winther Tamaki>is a question for you, Glen. What do you think of network states as an experiment for the tech CEOs as</v>
+
+662
+01:08:49.759 --> 01:08:56.318
+<v Mia Winther Tamaki>dictators?</v> <v John Donvan>What did you say?</v> <v Mia Winther Tamaki>Network states.</v> <v John Donvan>Network states.</v> <v Glen Weyl>I—</v>
+
+663
+01:08:56.319 --> 01:09:03.359
+<v Glen Weyl>yeah, Balaji Srinivasan's idea that basically groups of people should form online, break off, and try an</v>
+
+664
+01:09:03.359 --> 01:09:08.560
+<v Glen Weyl>experiment in different ways of living. Look, I love the idea of experiments</v>
+
+665
+01:09:08.560 --> 01:09:14.318
+<v Glen Weyl>and new ways of living. I really dislike the notion that you're going to get a bunch of people who are going to</v>
+
+666
+01:09:14.319 --> 01:09:19.600
+<v Glen Weyl>just completely agree on everything, go off somewhere, and disconnect themselves from the rest of the world.</v>
+
+667
+01:09:19.600 --> 01:09:24.960
+<v Glen Weyl>So the idea of a network — I actually think the network state idea, the</v>
+
+668
+01:09:24.960 --> 01:09:30.640
+<v Glen Weyl>name is really contradictory, because the whole concept of a network was that people are connected in complex ways.</v>
+
+669
+01:09:30.640 --> 01:09:37.040
+<v Glen Weyl>They don't just go off into some feudal thing and separate themselves from the rest of the world. They're a part of a network. That is the meaning</v>
+
+670
+01:09:37.040 --> 01:09:43.199
+<v Glen Weyl>of a network. The whole idea of the internet was that we don't just have these feudal things. We have all these complex connections. And so</v>
+
+671
+01:09:43.199 --> 01:09:48.719
+<v Glen Weyl>yeah, I believe in network societies that have experiments going on, or connect everything else. I don't believe</v>
+
+672
+01:09:48.719 --> 01:09:54.000
+<v Glen Weyl>in people going off and separating themselves from everyone else and running themselves like some kind of fiefdom.</v>
+
+673
+01:09:54.000 --> 01:10:02.119
+<v John Donvan>Okay, everybody, thank you for your questions. We're going to move to our closing round.</v> <v Curtis Yarvin>We can do one of those.</v> <v John Donvan>Yeah.</v>
+
+674
+01:10:02.400 --> 01:10:08.640
+<v John Donvan>In our closing round, each of our debaters once again stands up and makes an argument, uninterrupted,</v>
+
+675
+01:10:08.640 --> 01:10:15.199
+<v John Donvan>appealing directly to you. And Curtis, you're up first with your closing. And again, reminding everybody, our question is, should the US be ruled by a CEO</v>
+
+676
+01:10:15.199 --> 01:10:21.600
+<v John Donvan>dictator? Your closing, please.</v> <v Curtis Yarvin>Thank you. Thank you, everyone.</v>
+
+677
+01:10:21.600 --> 01:10:26.880
+<v Curtis Yarvin>I'm trying to go through the points here that I think have</v>
+
+678
+01:10:26.880 --> 01:10:34.800
+<v Curtis Yarvin>sort of poorly descended into. I think the most important point</v>
+
+679
+01:10:34.800 --> 01:10:40.480
+<v Curtis Yarvin>is essentially, I think that when Glen sort of kind</v>
+
+680
+01:10:40.480 --> 01:10:47.440
+<v Curtis Yarvin>of comes back to his studies and his results over the last 200 years and so forth, I would say he's not thinking</v>
+
+681
+01:10:47.440 --> 01:10:54.640
+<v Curtis Yarvin>very scientifically, because he's essentially looking at history through this massive fisheye lens, where he sort</v>
+
+682
+01:10:54.640 --> 01:11:00.880
+<v Curtis Yarvin>of wants to essentially destroy all evidence before 1750 or so. And he says,</v>
+
+683
+01:11:00.880 --> 01:11:07.600
+<v Curtis Yarvin>"Oh, because they didn't have the internet and antibiotics and computers, we can sort of forget about anything</v>
+
+684
+01:11:07.600 --> 01:11:14.080
+<v Curtis Yarvin>they learned in this period of time." And I'm like, "No, actually, because they had to run a government without the</v>
+
+685
+01:11:14.080 --> 01:11:20.159
+<v Curtis Yarvin>internet or computers or phones, actually, we can see how impressive</v>
+
+686
+01:11:20.159 --> 01:11:27.280
+<v Curtis Yarvin>their results were." And there's an example of this that I like to give in terms of the fall of the Roman</v>
+
+687
+01:11:27.280 --> 01:11:33.440
+<v Curtis Yarvin>Republic, because we sort of heard this consensus idea out there that the fall of the Roman</v>
+
+688
+01:11:33.440 --> 01:11:40.000
+<v Curtis Yarvin>Republic was because authoritarians took over. Actually, the fall of the Roman Republic</v>
+
+689
+01:11:40.000 --> 01:11:47.120
+<v Curtis Yarvin>was because the military system of the Roman Republic was much, much more effective than the civilian system. And</v>
+
+690
+01:11:47.120 --> 01:11:54.400
+<v Curtis Yarvin>the way Rome really found that out was that — not even Caesar — they had appointed this guy called Pompey to basically extirpate</v>
+
+691
+01:11:54.400 --> 01:12:01.040
+<v Curtis Yarvin>the pirates from the Mediterranean, which was like ending the drug gangs</v>
+
+692
+01:12:01.040 --> 01:12:06.560
+<v Curtis Yarvin>in Mexico. And they were like, "We have failed to do this with the Roman</v>
+
+693
+01:12:06.560 --> 01:12:12.239
+<v Curtis Yarvin>civil system. Let's do it in the military way, top-down command, without</v>
+
+694
+01:12:12.239 --> 01:12:18.960
+<v Curtis Yarvin>any computers or guns or cell phones or whatever." As soon as they adopted the monarchical way of doing things, Pompey</v>
+
+695
+01:12:18.960 --> 01:12:24.719
+<v Curtis Yarvin>clears the Mediterranean of pirates in three months. It's very, very similar to</v>
+
+696
+01:12:24.719 --> 01:12:32.000
+<v Curtis Yarvin>Bukele in El Salvador. Here's a thing that people said couldn't be done, and it was just done. And people</v>
+
+697
+01:12:32.000 --> 01:12:38.400
+<v Curtis Yarvin>are like, "Wait a second, we need a new system of government." And that's what created the Roman Empire. And I think</v>
+
+698
+01:12:38.400 --> 01:12:43.600
+<v Curtis Yarvin>that if that hadn't happened, Rome would have been destroyed by the Gauls</v>
+
+699
+01:12:43.600 --> 01:12:49.360
+<v Curtis Yarvin>probably in about 50 BC.</v> <v John Donvan>Thank you, Curtis. And Glen,</v>
+
+700
+01:12:49.360 --> 01:12:55.199
+<v John Donvan>the last word is yours.</v> <v Glen Weyl>Two score and 17 minutes ago, we came</v>
+
+701
+01:12:55.199 --> 01:13:01.840
+<v Glen Weyl>forth upon this stage to debate whether government of the people, by the people, and for the people deserves to perish</v>
+
+702
+01:13:01.840 --> 01:13:09.600
+<v Glen Weyl>from this earth. The fact that we have to do that now is as clear a mark as any of the crisis</v>
+
+703
+01:13:09.600 --> 01:13:16.719
+<v Glen Weyl>facing our republic. Because, however extreme or even</v>
+
+704
+01:13:16.719 --> 01:13:23.760
+<v Glen Weyl>nihilistic you may find Mr. Yarvin's views, mark my words: he is no more a fringe figure in today's America than</v>
+
+705
+01:13:23.760 --> 01:13:31.199
+<v Glen Weyl>I am. He is the ear of the vice president and of the world's wealthiest man. Thomas Jefferson charged every</v>
+
+706
+01:13:31.199 --> 01:13:39.679
+<v Glen Weyl>future generation of Americans with a sacred duty to remake our institutions for changing times. And if we forget</v>
+
+707
+01:13:39.679 --> 01:13:46.000
+<v Glen Weyl>what we love about our way of life and default on that sacred trust, then we richly deserve the future that Mr.</v>
+
+708
+01:13:46.000 --> 01:13:52.000
+<v Glen Weyl>Yarvin promises us. Because, as Arnold Toynbee famously said, societies — great</v>
+
+709
+01:13:52.000 --> 01:13:57.040
+<v Glen Weyl>civilizations like the United States — never die from murder. They always die</v>
+
+710
+01:13:57.040 --> 01:14:04.000
+<v Glen Weyl>from suicide. And Mr. Yarvin today offered us a rich offering of the kind</v>
+
+711
+01:14:04.000 --> 01:14:10.320
+<v Glen Weyl>of cynicism and despair and distrust that rends E Pluribus Unum, and</v>
+
+712
+01:14:10.320 --> 01:14:16.080
+<v Glen Weyl>that surrendered the French to the Vichy, and Afghanistan to the</v>
+
+713
+01:14:16.080 --> 01:14:22.800
+<v Glen Weyl>Taliban. But the American spirit has never surrendered to any of the enemies</v>
+
+714
+01:14:22.800 --> 01:14:28.719
+<v Glen Weyl>that Mr. Yarvin would have had us surrender to — the Tories, the slave</v>
+
+715
+01:14:28.719 --> 01:14:36.080
+<v Glen Weyl>drivers, the appeasers, and the totalitarians all wilted in the face of the people who, like my ancestors, came</v>
+
+716
+01:14:36.080 --> 01:14:42.080
+<v Glen Weyl>here escaping the lash and the gas chamber. And it's in their name that I'm</v>
+
+717
+01:14:42.080 --> 01:14:49.440
+<v Glen Weyl>up here on this stage today, unwilling to be part of the first generation of Americans to surrender that legacy.</v>
+
+718
+01:14:49.440 --> 01:14:55.120
+<v Glen Weyl>Instead, tired as I am, I'm here to rebuild our republic so that my two</v>
+
+719
+01:14:55.120 --> 01:15:02.560
+<v Glen Weyl>daughters, sitting at home watching this debate on the very ground where their mother's ancestors fought and died to</v>
+
+720
+01:15:02.560 --> 01:15:08.400
+<v Glen Weyl>see off our last monarch, can grow up with the courage and the pride in their</v>
+
+721
+01:15:08.400 --> 01:15:16.920
+<v Glen Weyl>heritage to spit in the eye of anyone who demands that they kneel before their master.</v> <v Glen Weyl>Thank you.</v>
+
+722
+01:15:19.100 --> 01:15:24.239
+[Applause] <v John Donvan>And everybody, that is</v>
+
+723
+01:15:24.239 --> 01:15:30.000
+<v John Donvan>a wrap on this debate. I want to thank our debaters, Curtis Yarvin and Glen Weyl. We so appreciate that the two of</v>
+
+724
+01:15:30.000 --> 01:15:36.000
+<v John Donvan>you came to the stage together, had this out with one another, did so respectfully throughout. So thank you</v>
+
+725
+01:15:36.000 --> 01:15:40.280
+<v John Donvan>for taking part in the debate.</v>
+
+726
+01:15:41.070 --> 01:15:44.159
+[Music]
+</content>
